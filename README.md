@@ -111,6 +111,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`catalog-dashboard-analyzer`](./skills/catalog-dashboard-analyzer) | Vendor-neutral skill to catalog dashboard analyzer and produce prioritized, actionable findings. |
 | [`catalog-experiment-analyzer`](./skills/catalog-experiment-analyzer) | Vendor-neutral skill to catalog experiment analyzer and produce prioritized, actionable findings. |
 | [`catalog-forecast-analyzer`](./skills/catalog-forecast-analyzer) | Vendor-neutral skill to catalog forecast analyzer and produce prioritized, actionable findings. |
+| [`catalog-incident-auditor`](./skills/catalog-incident-auditor) | Vendor-neutral skill to catalog incident auditor and produce prioritized, actionable findings. |
 | [`catalog-migration-analyzer`](./skills/catalog-migration-analyzer) | Vendor-neutral skill to catalog migration analyzer and produce prioritized, actionable findings. |
 | [`catalog-policy-auditor`](./skills/catalog-policy-auditor) | Vendor-neutral skill to catalog policy auditor and produce prioritized, actionable findings. |
 | [`catalog-quota-auditor`](./skills/catalog-quota-auditor) | Vendor-neutral skill to catalog quota auditor and produce prioritized, actionable findings. |
@@ -202,6 +203,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`finance-dashboard-analyzer`](./skills/finance-dashboard-analyzer) | Vendor-neutral skill to finance dashboard analyzer and produce prioritized, actionable findings. |
 | [`finance-experiment-analyzer`](./skills/finance-experiment-analyzer) | Vendor-neutral skill to finance experiment analyzer and produce prioritized, actionable findings. |
 | [`finance-forecast-analyzer`](./skills/finance-forecast-analyzer) | Vendor-neutral skill to finance forecast analyzer and produce prioritized, actionable findings. |
+| [`finance-incident-auditor`](./skills/finance-incident-auditor) | Vendor-neutral skill to finance incident auditor and produce prioritized, actionable findings. |
 | [`finance-migration-analyzer`](./skills/finance-migration-analyzer) | Vendor-neutral skill to finance migration analyzer and produce prioritized, actionable findings. |
 | [`finance-policy-auditor`](./skills/finance-policy-auditor) | Vendor-neutral skill to finance policy auditor and produce prioritized, actionable findings. |
 | [`finance-quota-auditor`](./skills/finance-quota-auditor) | Vendor-neutral skill to finance quota auditor and produce prioritized, actionable findings. |
@@ -235,6 +237,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`identity-dashboard-analyzer`](./skills/identity-dashboard-analyzer) | Vendor-neutral skill to identity dashboard analyzer and produce prioritized, actionable findings. |
 | [`identity-experiment-analyzer`](./skills/identity-experiment-analyzer) | Vendor-neutral skill to identity experiment analyzer and produce prioritized, actionable findings. |
 | [`identity-forecast-analyzer`](./skills/identity-forecast-analyzer) | Vendor-neutral skill to identity forecast analyzer and produce prioritized, actionable findings. |
+| [`identity-incident-auditor`](./skills/identity-incident-auditor) | Vendor-neutral skill to identity incident auditor and produce prioritized, actionable findings. |
 | [`identity-migration-analyzer`](./skills/identity-migration-analyzer) | Vendor-neutral skill to identity migration analyzer and produce prioritized, actionable findings. |
 | [`identity-policy-auditor`](./skills/identity-policy-auditor) | Vendor-neutral skill to identity policy auditor and produce prioritized, actionable findings. |
 | [`identity-provisioning-auditor`](./skills/identity-provisioning-auditor) | Vendor-neutral skill to audit identity provisioning workflows for timing, scope, and policy violations. |
@@ -365,6 +368,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`privacy-dsar-triage-assistant`](./skills/privacy-dsar-triage-assistant) | Vendor-neutral skill to triage data subject requests and map required systems and timelines. |
 | [`privacy-experiment-analyzer`](./skills/privacy-experiment-analyzer) | Vendor-neutral skill to privacy experiment analyzer and produce prioritized, actionable findings. |
 | [`privacy-forecast-analyzer`](./skills/privacy-forecast-analyzer) | Vendor-neutral skill to privacy forecast analyzer and produce prioritized, actionable findings. |
+| [`privacy-incident-auditor`](./skills/privacy-incident-auditor) | Vendor-neutral skill to privacy incident auditor and produce prioritized, actionable findings. |
 | [`privacy-migration-analyzer`](./skills/privacy-migration-analyzer) | Vendor-neutral skill to privacy migration analyzer and produce prioritized, actionable findings. |
 | [`privacy-policy-auditor`](./skills/privacy-policy-auditor) | Vendor-neutral skill to privacy policy auditor and produce prioritized, actionable findings. |
 | [`privacy-policy-diff-summarizer`](./skills/privacy-policy-diff-summarizer) | Diff two privacy policy texts and produce a vendor-neutral summary of materially changed sections and risk flags. |
@@ -430,6 +434,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`sales-experiment-analyzer`](./skills/sales-experiment-analyzer) | Vendor-neutral skill to sales experiment analyzer and produce prioritized, actionable findings. |
 | [`sales-forecast-analyzer`](./skills/sales-forecast-analyzer) | Vendor-neutral skill to sales forecast analyzer and produce prioritized, actionable findings. |
 | [`sales-forecast-bias-checker`](./skills/sales-forecast-bias-checker) | Vendor-neutral skill to detect systematic forecast bias by rep, segment, and stage. |
+| [`sales-incident-auditor`](./skills/sales-incident-auditor) | Vendor-neutral skill to sales incident auditor and produce prioritized, actionable findings. |
 | [`sales-migration-analyzer`](./skills/sales-migration-analyzer) | Vendor-neutral skill to sales migration analyzer and produce prioritized, actionable findings. |
 | [`sales-policy-auditor`](./skills/sales-policy-auditor) | Vendor-neutral skill to sales policy auditor and produce prioritized, actionable findings. |
 | [`sales-quota-auditor`](./skills/sales-quota-auditor) | Vendor-neutral skill to sales quota auditor and produce prioritized, actionable findings. |
