@@ -2013,5 +2013,105 @@
     "slug": "pipeline-incident-auditor",
     "title": "Pipeline Incident Auditor",
     "description": "Vendor-neutral skill to pipeline incident auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "partner-incident-auditor",
+    "title": "Partner Incident Auditor",
+    "description": "Vendor-neutral skill to partner incident auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "mobile-incident-auditor",
+    "title": "Mobile Incident Auditor",
+    "description": "Vendor-neutral skill to mobile incident auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "cloud-incident-auditor",
+    "title": "Cloud Incident Auditor",
+    "description": "Vendor-neutral skill to cloud incident auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "api-funnel-auditor",
+    "title": "Api Funnel Auditor",
+    "description": "Vendor-neutral skill to api funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "billing-funnel-auditor",
+    "title": "Billing Funnel Auditor",
+    "description": "Vendor-neutral skill to billing funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "support-funnel-auditor",
+    "title": "Support Funnel Auditor",
+    "description": "Vendor-neutral skill to support funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "security-funnel-auditor",
+    "title": "Security Funnel Auditor",
+    "description": "Vendor-neutral skill to security funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "release-funnel-auditor",
+    "title": "Release Funnel Auditor",
+    "description": "Vendor-neutral skill to release funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "analytics-funnel-auditor",
+    "title": "Analytics Funnel Auditor",
+    "description": "Vendor-neutral skill to analytics funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "ops-funnel-auditor",
+    "title": "Ops Funnel Auditor",
+    "description": "Vendor-neutral skill to ops funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "growth-funnel-auditor",
+    "title": "Growth Funnel Auditor",
+    "description": "Vendor-neutral skill to growth funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "data-funnel-auditor",
+    "title": "Data Funnel Auditor",
+    "description": "Vendor-neutral skill to data funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "infra-funnel-auditor",
+    "title": "Infra Funnel Auditor",
+    "description": "Vendor-neutral skill to infra funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "product-funnel-auditor",
+    "title": "Product Funnel Auditor",
+    "description": "Vendor-neutral skill to product funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "sales-funnel-auditor",
+    "title": "Sales Funnel Auditor",
+    "description": "Vendor-neutral skill to sales funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "finance-funnel-auditor",
+    "title": "Finance Funnel Auditor",
+    "description": "Vendor-neutral skill to finance funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "privacy-funnel-auditor",
+    "title": "Privacy Funnel Auditor",
+    "description": "Vendor-neutral skill to privacy funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "identity-funnel-auditor",
+    "title": "Identity Funnel Auditor",
+    "description": "Vendor-neutral skill to identity funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "catalog-funnel-auditor",
+    "title": "Catalog Funnel Auditor",
+    "description": "Vendor-neutral skill to catalog funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "pipeline-funnel-auditor",
+    "title": "Pipeline Funnel Auditor",
+    "description": "Vendor-neutral skill to pipeline funnel auditor and produce prioritized, actionable findings."
   }
 ]
