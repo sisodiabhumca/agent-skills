@@ -113,6 +113,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`catalog-dashboard-analyzer`](./skills/catalog-dashboard-analyzer) | Vendor-neutral skill to catalog dashboard analyzer and produce prioritized, actionable findings. |
 | [`catalog-experiment-analyzer`](./skills/catalog-experiment-analyzer) | Vendor-neutral skill to catalog experiment analyzer and produce prioritized, actionable findings. |
 | [`catalog-forecast-analyzer`](./skills/catalog-forecast-analyzer) | Vendor-neutral skill to catalog forecast analyzer and produce prioritized, actionable findings. |
+| [`catalog-funnel-auditor`](./skills/catalog-funnel-auditor) | Vendor-neutral skill to catalog funnel auditor and produce prioritized, actionable findings. |
 | [`catalog-incident-auditor`](./skills/catalog-incident-auditor) | Vendor-neutral skill to catalog incident auditor and produce prioritized, actionable findings. |
 | [`catalog-migration-analyzer`](./skills/catalog-migration-analyzer) | Vendor-neutral skill to catalog migration analyzer and produce prioritized, actionable findings. |
 | [`catalog-policy-auditor`](./skills/catalog-policy-auditor) | Vendor-neutral skill to catalog policy auditor and produce prioritized, actionable findings. |
@@ -240,6 +241,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`identity-dashboard-analyzer`](./skills/identity-dashboard-analyzer) | Vendor-neutral skill to identity dashboard analyzer and produce prioritized, actionable findings. |
 | [`identity-experiment-analyzer`](./skills/identity-experiment-analyzer) | Vendor-neutral skill to identity experiment analyzer and produce prioritized, actionable findings. |
 | [`identity-forecast-analyzer`](./skills/identity-forecast-analyzer) | Vendor-neutral skill to identity forecast analyzer and produce prioritized, actionable findings. |
+| [`identity-funnel-auditor`](./skills/identity-funnel-auditor) | Vendor-neutral skill to identity funnel auditor and produce prioritized, actionable findings. |
 | [`identity-incident-auditor`](./skills/identity-incident-auditor) | Vendor-neutral skill to identity incident auditor and produce prioritized, actionable findings. |
 | [`identity-migration-analyzer`](./skills/identity-migration-analyzer) | Vendor-neutral skill to identity migration analyzer and produce prioritized, actionable findings. |
 | [`identity-policy-auditor`](./skills/identity-policy-auditor) | Vendor-neutral skill to identity policy auditor and produce prioritized, actionable findings. |
@@ -354,6 +356,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`pipeline-experiment-analyzer`](./skills/pipeline-experiment-analyzer) | Vendor-neutral skill to pipeline experiment analyzer and produce prioritized, actionable findings. |
 | [`pipeline-flake-detector`](./skills/pipeline-flake-detector) | Vendor-neutral skill to detect flaky CI jobs from historical run data and suggest stabilization actions. |
 | [`pipeline-forecast-analyzer`](./skills/pipeline-forecast-analyzer) | Vendor-neutral skill to pipeline forecast analyzer and produce prioritized, actionable findings. |
+| [`pipeline-funnel-auditor`](./skills/pipeline-funnel-auditor) | Vendor-neutral skill to pipeline funnel auditor and produce prioritized, actionable findings. |
 | [`pipeline-incident-auditor`](./skills/pipeline-incident-auditor) | Vendor-neutral skill to pipeline incident auditor and produce prioritized, actionable findings. |
 | [`pipeline-migration-analyzer`](./skills/pipeline-migration-analyzer) | Vendor-neutral skill to pipeline migration analyzer and produce prioritized, actionable findings. |
 | [`pipeline-policy-auditor`](./skills/pipeline-policy-auditor) | Vendor-neutral skill to pipeline policy auditor and produce prioritized, actionable findings. |
@@ -373,6 +376,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`privacy-dsar-triage-assistant`](./skills/privacy-dsar-triage-assistant) | Vendor-neutral skill to triage data subject requests and map required systems and timelines. |
 | [`privacy-experiment-analyzer`](./skills/privacy-experiment-analyzer) | Vendor-neutral skill to privacy experiment analyzer and produce prioritized, actionable findings. |
 | [`privacy-forecast-analyzer`](./skills/privacy-forecast-analyzer) | Vendor-neutral skill to privacy forecast analyzer and produce prioritized, actionable findings. |
+| [`privacy-funnel-auditor`](./skills/privacy-funnel-auditor) | Vendor-neutral skill to privacy funnel auditor and produce prioritized, actionable findings. |
 | [`privacy-incident-auditor`](./skills/privacy-incident-auditor) | Vendor-neutral skill to privacy incident auditor and produce prioritized, actionable findings. |
 | [`privacy-migration-analyzer`](./skills/privacy-migration-analyzer) | Vendor-neutral skill to privacy migration analyzer and produce prioritized, actionable findings. |
 | [`privacy-policy-auditor`](./skills/privacy-policy-auditor) | Vendor-neutral skill to privacy policy auditor and produce prioritized, actionable findings. |
@@ -484,6 +488,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`support-escalation-router`](./skills/support-escalation-router) | Vendor-neutral skill to route support escalations based on severity, customer tier, and SLA exposure. |
 | [`support-experiment-analyzer`](./skills/support-experiment-analyzer) | Vendor-neutral skill to support experiment analyzer and produce prioritized, actionable findings. |
 | [`support-forecast-analyzer`](./skills/support-forecast-analyzer) | Vendor-neutral skill to support forecast analyzer and produce prioritized, actionable findings. |
+| [`support-funnel-auditor`](./skills/support-funnel-auditor) | Vendor-neutral skill to support funnel auditor and produce prioritized, actionable findings. |
 | [`support-incident-auditor`](./skills/support-incident-auditor) | Vendor-neutral skill to support incident auditor and produce prioritized, actionable findings. |
 | [`support-macro-gap-analyzer`](./skills/support-macro-gap-analyzer) | Vendor-neutral skill to find support ticket themes lacking macro coverage and draft macro candidates. |
 | [`support-macro-personalizer`](./skills/support-macro-personalizer) | Vendor-neutral skill to render customer support macros with variables, validate placeholders, and output ready-to-send drafts. |
