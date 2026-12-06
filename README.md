@@ -209,6 +209,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`finance-dashboard-analyzer`](./skills/finance-dashboard-analyzer) | Vendor-neutral skill to finance dashboard analyzer and produce prioritized, actionable findings. |
 | [`finance-experiment-analyzer`](./skills/finance-experiment-analyzer) | Vendor-neutral skill to finance experiment analyzer and produce prioritized, actionable findings. |
 | [`finance-forecast-analyzer`](./skills/finance-forecast-analyzer) | Vendor-neutral skill to finance forecast analyzer and produce prioritized, actionable findings. |
+| [`finance-funnel-auditor`](./skills/finance-funnel-auditor) | Vendor-neutral skill to finance funnel auditor and produce prioritized, actionable findings. |
 | [`finance-incident-auditor`](./skills/finance-incident-auditor) | Vendor-neutral skill to finance incident auditor and produce prioritized, actionable findings. |
 | [`finance-migration-analyzer`](./skills/finance-migration-analyzer) | Vendor-neutral skill to finance migration analyzer and produce prioritized, actionable findings. |
 | [`finance-policy-auditor`](./skills/finance-policy-auditor) | Vendor-neutral skill to finance policy auditor and produce prioritized, actionable findings. |
@@ -400,6 +401,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`product-experiment-analyzer`](./skills/product-experiment-analyzer) | Vendor-neutral skill to product experiment analyzer and produce prioritized, actionable findings. |
 | [`product-feedback-router`](./skills/product-feedback-router) | Vendor-neutral skill to route product feedback to owners with priority and duplicate detection. |
 | [`product-forecast-analyzer`](./skills/product-forecast-analyzer) | Vendor-neutral skill to product forecast analyzer and produce prioritized, actionable findings. |
+| [`product-funnel-auditor`](./skills/product-funnel-auditor) | Vendor-neutral skill to product funnel auditor and produce prioritized, actionable findings. |
 | [`product-incident-auditor`](./skills/product-incident-auditor) | Vendor-neutral skill to product incident auditor and produce prioritized, actionable findings. |
 | [`product-migration-analyzer`](./skills/product-migration-analyzer) | Vendor-neutral skill to product migration analyzer and produce prioritized, actionable findings. |
 | [`product-ops-ticket-clusterer`](./skills/product-ops-ticket-clusterer) | Vendor-neutral skill to cluster product ops tickets into themes with owner recommendations. |
@@ -421,6 +423,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`release-dashboard-analyzer`](./skills/release-dashboard-analyzer) | Vendor-neutral skill to release dashboard analyzer and produce prioritized, actionable findings. |
 | [`release-experiment-analyzer`](./skills/release-experiment-analyzer) | Vendor-neutral skill to release experiment analyzer and produce prioritized, actionable findings. |
 | [`release-forecast-analyzer`](./skills/release-forecast-analyzer) | Vendor-neutral skill to release forecast analyzer and produce prioritized, actionable findings. |
+| [`release-funnel-auditor`](./skills/release-funnel-auditor) | Vendor-neutral skill to release funnel auditor and produce prioritized, actionable findings. |
 | [`release-incident-auditor`](./skills/release-incident-auditor) | Vendor-neutral skill to release incident auditor and produce prioritized, actionable findings. |
 | [`release-migration-analyzer`](./skills/release-migration-analyzer) | Vendor-neutral skill to release migration analyzer and produce prioritized, actionable findings. |
 | [`release-notes-audience-adapter`](./skills/release-notes-audience-adapter) | Vendor-neutral skill to adapt release notes for customer, support, and sales audiences. |
@@ -448,6 +451,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`sales-experiment-analyzer`](./skills/sales-experiment-analyzer) | Vendor-neutral skill to sales experiment analyzer and produce prioritized, actionable findings. |
 | [`sales-forecast-analyzer`](./skills/sales-forecast-analyzer) | Vendor-neutral skill to sales forecast analyzer and produce prioritized, actionable findings. |
 | [`sales-forecast-bias-checker`](./skills/sales-forecast-bias-checker) | Vendor-neutral skill to detect systematic forecast bias by rep, segment, and stage. |
+| [`sales-funnel-auditor`](./skills/sales-funnel-auditor) | Vendor-neutral skill to sales funnel auditor and produce prioritized, actionable findings. |
 | [`sales-incident-auditor`](./skills/sales-incident-auditor) | Vendor-neutral skill to sales incident auditor and produce prioritized, actionable findings. |
 | [`sales-migration-analyzer`](./skills/sales-migration-analyzer) | Vendor-neutral skill to sales migration analyzer and produce prioritized, actionable findings. |
 | [`sales-policy-auditor`](./skills/sales-policy-auditor) | Vendor-neutral skill to sales policy auditor and produce prioritized, actionable findings. |
@@ -466,6 +470,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`security-exception-expiry-tracker`](./skills/security-exception-expiry-tracker) | Vendor-neutral skill to track security exception expirations and generate remediation reminders. |
 | [`security-experiment-analyzer`](./skills/security-experiment-analyzer) | Vendor-neutral skill to security experiment analyzer and produce prioritized, actionable findings. |
 | [`security-forecast-analyzer`](./skills/security-forecast-analyzer) | Vendor-neutral skill to security forecast analyzer and produce prioritized, actionable findings. |
+| [`security-funnel-auditor`](./skills/security-funnel-auditor) | Vendor-neutral skill to security funnel auditor and produce prioritized, actionable findings. |
 | [`security-incident-auditor`](./skills/security-incident-auditor) | Vendor-neutral skill to security incident auditor and produce prioritized, actionable findings. |
 | [`security-migration-analyzer`](./skills/security-migration-analyzer) | Vendor-neutral skill to security migration analyzer and produce prioritized, actionable findings. |
 | [`security-patch-sla-tracker`](./skills/security-patch-sla-tracker) | Vendor-neutral skill to track security patch SLAs and escalate overdue critical vulnerabilities. |
