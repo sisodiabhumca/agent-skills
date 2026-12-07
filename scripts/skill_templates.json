@@ -2113,5 +2113,105 @@
     "slug": "pipeline-funnel-auditor",
     "title": "Pipeline Funnel Auditor",
     "description": "Vendor-neutral skill to pipeline funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "partner-funnel-auditor",
+    "title": "Partner Funnel Auditor",
+    "description": "Vendor-neutral skill to partner funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "mobile-funnel-auditor",
+    "title": "Mobile Funnel Auditor",
+    "description": "Vendor-neutral skill to mobile funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "cloud-funnel-auditor",
+    "title": "Cloud Funnel Auditor",
+    "description": "Vendor-neutral skill to cloud funnel auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "api-contract-auditor",
+    "title": "Api Contract Auditor",
+    "description": "Vendor-neutral skill to api contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "billing-contract-auditor",
+    "title": "Billing Contract Auditor",
+    "description": "Vendor-neutral skill to billing contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "support-contract-auditor",
+    "title": "Support Contract Auditor",
+    "description": "Vendor-neutral skill to support contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "security-contract-auditor",
+    "title": "Security Contract Auditor",
+    "description": "Vendor-neutral skill to security contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "release-contract-auditor",
+    "title": "Release Contract Auditor",
+    "description": "Vendor-neutral skill to release contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "analytics-contract-auditor",
+    "title": "Analytics Contract Auditor",
+    "description": "Vendor-neutral skill to analytics contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "ops-contract-auditor",
+    "title": "Ops Contract Auditor",
+    "description": "Vendor-neutral skill to ops contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "growth-contract-auditor",
+    "title": "Growth Contract Auditor",
+    "description": "Vendor-neutral skill to growth contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "data-contract-auditor",
+    "title": "Data Contract Auditor",
+    "description": "Vendor-neutral skill to data contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "infra-contract-auditor",
+    "title": "Infra Contract Auditor",
+    "description": "Vendor-neutral skill to infra contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "product-contract-auditor",
+    "title": "Product Contract Auditor",
+    "description": "Vendor-neutral skill to product contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "sales-contract-auditor",
+    "title": "Sales Contract Auditor",
+    "description": "Vendor-neutral skill to sales contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "finance-contract-auditor",
+    "title": "Finance Contract Auditor",
+    "description": "Vendor-neutral skill to finance contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "privacy-contract-auditor",
+    "title": "Privacy Contract Auditor",
+    "description": "Vendor-neutral skill to privacy contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "identity-contract-auditor",
+    "title": "Identity Contract Auditor",
+    "description": "Vendor-neutral skill to identity contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "catalog-contract-auditor",
+    "title": "Catalog Contract Auditor",
+    "description": "Vendor-neutral skill to catalog contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "pipeline-contract-auditor",
+    "title": "Pipeline Contract Auditor",
+    "description": "Vendor-neutral skill to pipeline contract auditor and produce prioritized, actionable findings."
   }
 ]
