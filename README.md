@@ -65,6 +65,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`api-changelog-impact-analyzer`](./skills/api-changelog-impact-analyzer) | Vendor-neutral skill for analyzing an API changelog and identifying likely breaking changes and downstream impacts. |
 | [`api-changelog-summarizer`](./skills/api-changelog-summarizer) | Vendor-neutral skill to convert an API diff (before/after schemas or endpoints) into a structured changelog with breaking changes and migration guidance. |
 | [`api-consent-analyzer`](./skills/api-consent-analyzer) | Vendor-neutral skill to api consent analyzer and produce prioritized, actionable findings. |
+| [`api-contract-auditor`](./skills/api-contract-auditor) | Vendor-neutral skill to api contract auditor and produce prioritized, actionable findings. |
 | [`api-contract-diff`](./skills/api-contract-diff) | Vendor-neutral skill to compare two OpenAPI 3 specifications and produce a structured contract change report with breaking-change detection. |
 | [`api-dashboard-analyzer`](./skills/api-dashboard-analyzer) | Vendor-neutral skill to api dashboard analyzer and produce prioritized, actionable findings. |
 | [`api-deprecation-impact-analyzer`](./skills/api-deprecation-impact-analyzer) | Vendor-neutral skill to analyze API deprecation impact on consumers and migration urgency. |
@@ -135,6 +136,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`cloud-dependency-analyzer`](./skills/cloud-dependency-analyzer) | Vendor-neutral skill to cloud dependency analyzer and produce prioritized, actionable findings. |
 | [`cloud-experiment-analyzer`](./skills/cloud-experiment-analyzer) | Vendor-neutral skill to cloud experiment analyzer and produce prioritized, actionable findings. |
 | [`cloud-forecast-analyzer`](./skills/cloud-forecast-analyzer) | Vendor-neutral skill to cloud forecast analyzer and produce prioritized, actionable findings. |
+| [`cloud-funnel-auditor`](./skills/cloud-funnel-auditor) | Vendor-neutral skill to cloud funnel auditor and produce prioritized, actionable findings. |
 | [`cloud-incident-auditor`](./skills/cloud-incident-auditor) | Vendor-neutral skill to cloud incident auditor and produce prioritized, actionable findings. |
 | [`cloud-migration-analyzer`](./skills/cloud-migration-analyzer) | Vendor-neutral skill to cloud migration analyzer and produce prioritized, actionable findings. |
 | [`cloud-policy-auditor`](./skills/cloud-policy-auditor) | Vendor-neutral skill to cloud policy auditor and produce prioritized, actionable findings. |
@@ -306,6 +308,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`mobile-dependency-analyzer`](./skills/mobile-dependency-analyzer) | Vendor-neutral skill to mobile dependency analyzer and produce prioritized, actionable findings. |
 | [`mobile-experiment-analyzer`](./skills/mobile-experiment-analyzer) | Vendor-neutral skill to mobile experiment analyzer and produce prioritized, actionable findings. |
 | [`mobile-forecast-analyzer`](./skills/mobile-forecast-analyzer) | Vendor-neutral skill to mobile forecast analyzer and produce prioritized, actionable findings. |
+| [`mobile-funnel-auditor`](./skills/mobile-funnel-auditor) | Vendor-neutral skill to mobile funnel auditor and produce prioritized, actionable findings. |
 | [`mobile-incident-auditor`](./skills/mobile-incident-auditor) | Vendor-neutral skill to mobile incident auditor and produce prioritized, actionable findings. |
 | [`mobile-migration-analyzer`](./skills/mobile-migration-analyzer) | Vendor-neutral skill to mobile migration analyzer and produce prioritized, actionable findings. |
 | [`mobile-policy-auditor`](./skills/mobile-policy-auditor) | Vendor-neutral skill to mobile policy auditor and produce prioritized, actionable findings. |
@@ -325,6 +328,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`ops-backlog-analyzer`](./skills/ops-backlog-analyzer) | Vendor-neutral skill to ops backlog analyzer and produce prioritized, actionable findings. |
 | [`ops-budget-analyzer`](./skills/ops-budget-analyzer) | Vendor-neutral skill to ops budget analyzer and produce prioritized, actionable findings. |
 | [`ops-consent-analyzer`](./skills/ops-consent-analyzer) | Vendor-neutral skill to ops consent analyzer and produce prioritized, actionable findings. |
+| [`ops-contract-auditor`](./skills/ops-contract-auditor) | Vendor-neutral skill to ops contract auditor and produce prioritized, actionable findings. |
 | [`ops-dashboard-analyzer`](./skills/ops-dashboard-analyzer) | Vendor-neutral skill to ops dashboard analyzer and produce prioritized, actionable findings. |
 | [`ops-experiment-analyzer`](./skills/ops-experiment-analyzer) | Vendor-neutral skill to ops experiment analyzer and produce prioritized, actionable findings. |
 | [`ops-forecast-analyzer`](./skills/ops-forecast-analyzer) | Vendor-neutral skill to ops forecast analyzer and produce prioritized, actionable findings. |
@@ -347,6 +351,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`partner-dependency-analyzer`](./skills/partner-dependency-analyzer) | Vendor-neutral skill to partner dependency analyzer and produce prioritized, actionable findings. |
 | [`partner-experiment-analyzer`](./skills/partner-experiment-analyzer) | Vendor-neutral skill to partner experiment analyzer and produce prioritized, actionable findings. |
 | [`partner-forecast-analyzer`](./skills/partner-forecast-analyzer) | Vendor-neutral skill to partner forecast analyzer and produce prioritized, actionable findings. |
+| [`partner-funnel-auditor`](./skills/partner-funnel-auditor) | Vendor-neutral skill to partner funnel auditor and produce prioritized, actionable findings. |
 | [`partner-incident-auditor`](./skills/partner-incident-auditor) | Vendor-neutral skill to partner incident auditor and produce prioritized, actionable findings. |
 | [`partner-migration-analyzer`](./skills/partner-migration-analyzer) | Vendor-neutral skill to partner migration analyzer and produce prioritized, actionable findings. |
 | [`partner-policy-auditor`](./skills/partner-policy-auditor) | Vendor-neutral skill to partner policy auditor and produce prioritized, actionable findings. |
