@@ -167,6 +167,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`data-budget-analyzer`](./skills/data-budget-analyzer) | Vendor-neutral skill to data budget analyzer and produce prioritized, actionable findings. |
 | [`data-catalog-coverage-auditor`](./skills/data-catalog-coverage-auditor) | Vendor-neutral skill to audit data catalog coverage for critical tables and ownership gaps. |
 | [`data-consent-analyzer`](./skills/data-consent-analyzer) | Vendor-neutral skill to data consent analyzer and produce prioritized, actionable findings. |
+| [`data-contract-auditor`](./skills/data-contract-auditor) | Vendor-neutral skill to data contract auditor and produce prioritized, actionable findings. |
 | [`data-contract-enforcer`](./skills/data-contract-enforcer) | Use to validate dbt models or warehouse tables against a data contract YAML. |
 | [`data-contract-validator`](./skills/data-contract-validator) | Vendor-neutral skill to validate JSON records against a lightweight data contract (schema + rules) and produce a validation report. |
 | [`data-dashboard-analyzer`](./skills/data-dashboard-analyzer) | Vendor-neutral skill to data dashboard analyzer and produce prioritized, actionable findings. |
@@ -211,6 +212,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`finance-backlog-analyzer`](./skills/finance-backlog-analyzer) | Vendor-neutral skill to finance backlog analyzer and produce prioritized, actionable findings. |
 | [`finance-budget-analyzer`](./skills/finance-budget-analyzer) | Vendor-neutral skill to finance budget analyzer and produce prioritized, actionable findings. |
 | [`finance-consent-analyzer`](./skills/finance-consent-analyzer) | Vendor-neutral skill to finance consent analyzer and produce prioritized, actionable findings. |
+| [`finance-contract-auditor`](./skills/finance-contract-auditor) | Vendor-neutral skill to finance contract auditor and produce prioritized, actionable findings. |
 | [`finance-dashboard-analyzer`](./skills/finance-dashboard-analyzer) | Vendor-neutral skill to finance dashboard analyzer and produce prioritized, actionable findings. |
 | [`finance-experiment-analyzer`](./skills/finance-experiment-analyzer) | Vendor-neutral skill to finance experiment analyzer and produce prioritized, actionable findings. |
 | [`finance-forecast-analyzer`](./skills/finance-forecast-analyzer) | Vendor-neutral skill to finance forecast analyzer and produce prioritized, actionable findings. |
@@ -273,6 +275,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`infra-backlog-analyzer`](./skills/infra-backlog-analyzer) | Vendor-neutral skill to infra backlog analyzer and produce prioritized, actionable findings. |
 | [`infra-budget-analyzer`](./skills/infra-budget-analyzer) | Vendor-neutral skill to infra budget analyzer and produce prioritized, actionable findings. |
 | [`infra-consent-analyzer`](./skills/infra-consent-analyzer) | Vendor-neutral skill to infra consent analyzer and produce prioritized, actionable findings. |
+| [`infra-contract-auditor`](./skills/infra-contract-auditor) | Vendor-neutral skill to infra contract auditor and produce prioritized, actionable findings. |
 | [`infra-cost-tag-policy-enforcer`](./skills/infra-cost-tag-policy-enforcer) | Vendor-neutral skill to enforce cost-tag policies and list noncompliant resources by owner. |
 | [`infra-dashboard-analyzer`](./skills/infra-dashboard-analyzer) | Vendor-neutral skill to infra dashboard analyzer and produce prioritized, actionable findings. |
 | [`infra-experiment-analyzer`](./skills/infra-experiment-analyzer) | Vendor-neutral skill to infra experiment analyzer and produce prioritized, actionable findings. |
@@ -409,6 +412,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`product-backlog-analyzer`](./skills/product-backlog-analyzer) | Vendor-neutral skill to product backlog analyzer and produce prioritized, actionable findings. |
 | [`product-budget-analyzer`](./skills/product-budget-analyzer) | Vendor-neutral skill to product budget analyzer and produce prioritized, actionable findings. |
 | [`product-consent-analyzer`](./skills/product-consent-analyzer) | Vendor-neutral skill to product consent analyzer and produce prioritized, actionable findings. |
+| [`product-contract-auditor`](./skills/product-contract-auditor) | Vendor-neutral skill to product contract auditor and produce prioritized, actionable findings. |
 | [`product-dashboard-analyzer`](./skills/product-dashboard-analyzer) | Vendor-neutral skill to product dashboard analyzer and produce prioritized, actionable findings. |
 | [`product-experiment-analyzer`](./skills/product-experiment-analyzer) | Vendor-neutral skill to product experiment analyzer and produce prioritized, actionable findings. |
 | [`product-feedback-router`](./skills/product-feedback-router) | Vendor-neutral skill to route product feedback to owners with priority and duplicate detection. |
@@ -460,6 +464,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`sales-budget-analyzer`](./skills/sales-budget-analyzer) | Vendor-neutral skill to sales budget analyzer and produce prioritized, actionable findings. |
 | [`sales-call-objection-clusterer`](./skills/sales-call-objection-clusterer) | Vendor-neutral skill to cluster sales call objections and extract response patterns for enablement. |
 | [`sales-consent-analyzer`](./skills/sales-consent-analyzer) | Vendor-neutral skill to sales consent analyzer and produce prioritized, actionable findings. |
+| [`sales-contract-auditor`](./skills/sales-contract-auditor) | Vendor-neutral skill to sales contract auditor and produce prioritized, actionable findings. |
 | [`sales-dashboard-analyzer`](./skills/sales-dashboard-analyzer) | Vendor-neutral skill to sales dashboard analyzer and produce prioritized, actionable findings. |
 | [`sales-experiment-analyzer`](./skills/sales-experiment-analyzer) | Vendor-neutral skill to sales experiment analyzer and produce prioritized, actionable findings. |
 | [`sales-forecast-analyzer`](./skills/sales-forecast-analyzer) | Vendor-neutral skill to sales forecast analyzer and produce prioritized, actionable findings. |
