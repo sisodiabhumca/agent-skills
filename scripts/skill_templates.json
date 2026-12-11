@@ -2213,5 +2213,105 @@
     "slug": "pipeline-contract-auditor",
     "title": "Pipeline Contract Auditor",
     "description": "Vendor-neutral skill to pipeline contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "partner-contract-auditor",
+    "title": "Partner Contract Auditor",
+    "description": "Vendor-neutral skill to partner contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "mobile-contract-auditor",
+    "title": "Mobile Contract Auditor",
+    "description": "Vendor-neutral skill to mobile contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "cloud-contract-auditor",
+    "title": "Cloud Contract Auditor",
+    "description": "Vendor-neutral skill to cloud contract auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "api-schema-auditor",
+    "title": "Api Schema Auditor",
+    "description": "Vendor-neutral skill to api schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "billing-schema-auditor",
+    "title": "Billing Schema Auditor",
+    "description": "Vendor-neutral skill to billing schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "support-schema-auditor",
+    "title": "Support Schema Auditor",
+    "description": "Vendor-neutral skill to support schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "security-schema-auditor",
+    "title": "Security Schema Auditor",
+    "description": "Vendor-neutral skill to security schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "release-schema-auditor",
+    "title": "Release Schema Auditor",
+    "description": "Vendor-neutral skill to release schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "analytics-schema-auditor",
+    "title": "Analytics Schema Auditor",
+    "description": "Vendor-neutral skill to analytics schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "ops-schema-auditor",
+    "title": "Ops Schema Auditor",
+    "description": "Vendor-neutral skill to ops schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "growth-schema-auditor",
+    "title": "Growth Schema Auditor",
+    "description": "Vendor-neutral skill to growth schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "data-schema-auditor",
+    "title": "Data Schema Auditor",
+    "description": "Vendor-neutral skill to data schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "infra-schema-auditor",
+    "title": "Infra Schema Auditor",
+    "description": "Vendor-neutral skill to infra schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "product-schema-auditor",
+    "title": "Product Schema Auditor",
+    "description": "Vendor-neutral skill to product schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "sales-schema-auditor",
+    "title": "Sales Schema Auditor",
+    "description": "Vendor-neutral skill to sales schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "finance-schema-auditor",
+    "title": "Finance Schema Auditor",
+    "description": "Vendor-neutral skill to finance schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "privacy-schema-auditor",
+    "title": "Privacy Schema Auditor",
+    "description": "Vendor-neutral skill to privacy schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "identity-schema-auditor",
+    "title": "Identity Schema Auditor",
+    "description": "Vendor-neutral skill to identity schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "catalog-schema-auditor",
+    "title": "Catalog Schema Auditor",
+    "description": "Vendor-neutral skill to catalog schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "pipeline-schema-auditor",
+    "title": "Pipeline Schema Auditor",
+    "description": "Vendor-neutral skill to pipeline schema auditor and produce prioritized, actionable findings."
   }
 ]
