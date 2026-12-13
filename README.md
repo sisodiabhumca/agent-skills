@@ -56,6 +56,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`analytics-migration-analyzer`](./skills/analytics-migration-analyzer) | Vendor-neutral skill to analytics migration analyzer and produce prioritized, actionable findings. |
 | [`analytics-policy-auditor`](./skills/analytics-policy-auditor) | Vendor-neutral skill to analytics policy auditor and produce prioritized, actionable findings. |
 | [`analytics-quota-auditor`](./skills/analytics-quota-auditor) | Vendor-neutral skill to analytics quota auditor and produce prioritized, actionable findings. |
+| [`analytics-schema-auditor`](./skills/analytics-schema-auditor) | Vendor-neutral skill to analytics schema auditor and produce prioritized, actionable findings. |
 | [`analytics-ticket-auditor`](./skills/analytics-ticket-auditor) | Vendor-neutral skill to analytics ticket auditor and produce prioritized, actionable findings. |
 | [`analytics-usage-analyzer`](./skills/analytics-usage-analyzer) | Vendor-neutral skill to analytics usage analyzer and produce prioritized, actionable findings. |
 | [`analytics-webhook-analyzer`](./skills/analytics-webhook-analyzer) | Vendor-neutral skill to analytics webhook analyzer and produce prioritized, actionable findings. |
@@ -350,6 +351,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`ops-policy-auditor`](./skills/ops-policy-auditor) | Vendor-neutral skill to ops policy auditor and produce prioritized, actionable findings. |
 | [`ops-quota-auditor`](./skills/ops-quota-auditor) | Vendor-neutral skill to ops quota auditor and produce prioritized, actionable findings. |
 | [`ops-rca-hypothesis-generator`](./skills/ops-rca-hypothesis-generator) | Generates vendor-neutral root-cause-analysis (RCA) hypotheses from incident symptoms and recent changes, producing a prioritized investigation plan. |
+| [`ops-schema-auditor`](./skills/ops-schema-auditor) | Vendor-neutral skill to ops schema auditor and produce prioritized, actionable findings. |
 | [`ops-ticket-auditor`](./skills/ops-ticket-auditor) | Vendor-neutral skill to ops ticket auditor and produce prioritized, actionable findings. |
 | [`ops-usage-analyzer`](./skills/ops-usage-analyzer) | Vendor-neutral skill to ops usage analyzer and produce prioritized, actionable findings. |
 | [`ops-webhook-analyzer`](./skills/ops-webhook-analyzer) | Vendor-neutral skill to ops webhook analyzer and produce prioritized, actionable findings. |
@@ -458,6 +460,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`release-policy-auditor`](./skills/release-policy-auditor) | Vendor-neutral skill to release policy auditor and produce prioritized, actionable findings. |
 | [`release-quota-auditor`](./skills/release-quota-auditor) | Vendor-neutral skill to release quota auditor and produce prioritized, actionable findings. |
 | [`release-risk-checklist-builder`](./skills/release-risk-checklist-builder) | Vendor-neutral skill to generate a release risk checklist from scope, dependencies, and rollout constraints. |
+| [`release-schema-auditor`](./skills/release-schema-auditor) | Vendor-neutral skill to release schema auditor and produce prioritized, actionable findings. |
 | [`release-ticket-auditor`](./skills/release-ticket-auditor) | Vendor-neutral skill to release ticket auditor and produce prioritized, actionable findings. |
 | [`release-train-risk-ranker`](./skills/release-train-risk-ranker) | Vendor-neutral skill to rank release train candidates by dependency risk and rollback complexity. |
 | [`release-usage-analyzer`](./skills/release-usage-analyzer) | Vendor-neutral skill to release usage analyzer and produce prioritized, actionable findings. |
@@ -505,6 +508,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`security-patch-sla-tracker`](./skills/security-patch-sla-tracker) | Vendor-neutral skill to track security patch SLAs and escalate overdue critical vulnerabilities. |
 | [`security-policy-auditor`](./skills/security-policy-auditor) | Vendor-neutral skill to security policy auditor and produce prioritized, actionable findings. |
 | [`security-quota-auditor`](./skills/security-quota-auditor) | Vendor-neutral skill to security quota auditor and produce prioritized, actionable findings. |
+| [`security-schema-auditor`](./skills/security-schema-auditor) | Vendor-neutral skill to security schema auditor and produce prioritized, actionable findings. |
 | [`security-ticket-auditor`](./skills/security-ticket-auditor) | Vendor-neutral skill to security ticket auditor and produce prioritized, actionable findings. |
 | [`security-usage-analyzer`](./skills/security-usage-analyzer) | Vendor-neutral skill to security usage analyzer and produce prioritized, actionable findings. |
 | [`security-webhook-analyzer`](./skills/security-webhook-analyzer) | Vendor-neutral skill to security webhook analyzer and produce prioritized, actionable findings. |
@@ -535,6 +539,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`support-migration-analyzer`](./skills/support-migration-analyzer) | Vendor-neutral skill to support migration analyzer and produce prioritized, actionable findings. |
 | [`support-policy-auditor`](./skills/support-policy-auditor) | Vendor-neutral skill to support policy auditor and produce prioritized, actionable findings. |
 | [`support-quota-auditor`](./skills/support-quota-auditor) | Vendor-neutral skill to support quota auditor and produce prioritized, actionable findings. |
+| [`support-schema-auditor`](./skills/support-schema-auditor) | Vendor-neutral skill to support schema auditor and produce prioritized, actionable findings. |
 | [`support-sla-breach-detector`](./skills/support-sla-breach-detector) | Vendor-neutral skill for detecting support-ticket SLA breaches from exported ticket timelines. |
 | [`support-ticket-auditor`](./skills/support-ticket-auditor) | Vendor-neutral skill to support ticket auditor and produce prioritized, actionable findings. |
 | [`support-usage-analyzer`](./skills/support-usage-analyzer) | Vendor-neutral skill to support usage analyzer and produce prioritized, actionable findings. |
