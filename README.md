@@ -102,6 +102,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`billing-migration-analyzer`](./skills/billing-migration-analyzer) | Vendor-neutral skill to billing migration analyzer and produce prioritized, actionable findings. |
 | [`billing-policy-auditor`](./skills/billing-policy-auditor) | Vendor-neutral skill to billing policy auditor and produce prioritized, actionable findings. |
 | [`billing-quota-auditor`](./skills/billing-quota-auditor) | Vendor-neutral skill to billing quota auditor and produce prioritized, actionable findings. |
+| [`billing-schema-auditor`](./skills/billing-schema-auditor) | Vendor-neutral skill to billing schema auditor and produce prioritized, actionable findings. |
 | [`billing-ticket-auditor`](./skills/billing-ticket-auditor) | Vendor-neutral skill to billing ticket auditor and produce prioritized, actionable findings. |
 | [`billing-usage-analyzer`](./skills/billing-usage-analyzer) | Vendor-neutral skill to billing usage analyzer and produce prioritized, actionable findings. |
 | [`billing-webhook-analyzer`](./skills/billing-webhook-analyzer) | Vendor-neutral skill to billing webhook analyzer and produce prioritized, actionable findings. |
@@ -187,6 +188,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`data-quota-auditor`](./skills/data-quota-auditor) | Vendor-neutral skill to data quota auditor and produce prioritized, actionable findings. |
 | [`data-retention-enforcement-planner`](./skills/data-retention-enforcement-planner) | Vendor-neutral skill to plan retention enforcement jobs with legal hold and deletion safeguards. |
 | [`data-retention-policy-checker`](./skills/data-retention-policy-checker) | Vendor-neutral skill to check a data retention schedule for completeness and risk (coverage, deletion handling, legal holds) and produce a structured findings report. |
+| [`data-schema-auditor`](./skills/data-schema-auditor) | Vendor-neutral skill to data schema auditor and produce prioritized, actionable findings. |
 | [`data-ticket-auditor`](./skills/data-ticket-auditor) | Vendor-neutral skill to data ticket auditor and produce prioritized, actionable findings. |
 | [`data-usage-analyzer`](./skills/data-usage-analyzer) | Vendor-neutral skill to data usage analyzer and produce prioritized, actionable findings. |
 | [`data-webhook-analyzer`](./skills/data-webhook-analyzer) | Vendor-neutral skill to data webhook analyzer and produce prioritized, actionable findings. |
@@ -247,6 +249,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`growth-migration-analyzer`](./skills/growth-migration-analyzer) | Vendor-neutral skill to growth migration analyzer and produce prioritized, actionable findings. |
 | [`growth-policy-auditor`](./skills/growth-policy-auditor) | Vendor-neutral skill to growth policy auditor and produce prioritized, actionable findings. |
 | [`growth-quota-auditor`](./skills/growth-quota-auditor) | Vendor-neutral skill to growth quota auditor and produce prioritized, actionable findings. |
+| [`growth-schema-auditor`](./skills/growth-schema-auditor) | Vendor-neutral skill to growth schema auditor and produce prioritized, actionable findings. |
 | [`growth-ticket-auditor`](./skills/growth-ticket-auditor) | Vendor-neutral skill to growth ticket auditor and produce prioritized, actionable findings. |
 | [`growth-usage-analyzer`](./skills/growth-usage-analyzer) | Vendor-neutral skill to growth usage analyzer and produce prioritized, actionable findings. |
 | [`growth-webhook-analyzer`](./skills/growth-webhook-analyzer) | Vendor-neutral skill to growth webhook analyzer and produce prioritized, actionable findings. |
@@ -291,6 +294,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`infra-migration-analyzer`](./skills/infra-migration-analyzer) | Vendor-neutral skill to infra migration analyzer and produce prioritized, actionable findings. |
 | [`infra-policy-auditor`](./skills/infra-policy-auditor) | Vendor-neutral skill to infra policy auditor and produce prioritized, actionable findings. |
 | [`infra-quota-auditor`](./skills/infra-quota-auditor) | Vendor-neutral skill to infra quota auditor and produce prioritized, actionable findings. |
+| [`infra-schema-auditor`](./skills/infra-schema-auditor) | Vendor-neutral skill to infra schema auditor and produce prioritized, actionable findings. |
 | [`infra-ticket-auditor`](./skills/infra-ticket-auditor) | Vendor-neutral skill to infra ticket auditor and produce prioritized, actionable findings. |
 | [`infra-usage-analyzer`](./skills/infra-usage-analyzer) | Vendor-neutral skill to infra usage analyzer and produce prioritized, actionable findings. |
 | [`infra-webhook-analyzer`](./skills/infra-webhook-analyzer) | Vendor-neutral skill to infra webhook analyzer and produce prioritized, actionable findings. |
@@ -434,6 +438,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`product-ops-ticket-clusterer`](./skills/product-ops-ticket-clusterer) | Vendor-neutral skill to cluster product ops tickets into themes with owner recommendations. |
 | [`product-policy-auditor`](./skills/product-policy-auditor) | Vendor-neutral skill to product policy auditor and produce prioritized, actionable findings. |
 | [`product-quota-auditor`](./skills/product-quota-auditor) | Vendor-neutral skill to product quota auditor and produce prioritized, actionable findings. |
+| [`product-schema-auditor`](./skills/product-schema-auditor) | Vendor-neutral skill to product schema auditor and produce prioritized, actionable findings. |
 | [`product-ticket-auditor`](./skills/product-ticket-auditor) | Vendor-neutral skill to product ticket auditor and produce prioritized, actionable findings. |
 | [`product-trial-conversion-explainer`](./skills/product-trial-conversion-explainer) | Vendor-neutral skill to explain trial conversion changes across cohorts, channels, and onboarding paths. |
 | [`product-usage-analyzer`](./skills/product-usage-analyzer) | Vendor-neutral skill to product usage analyzer and produce prioritized, actionable findings. |
