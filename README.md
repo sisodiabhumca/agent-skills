@@ -53,6 +53,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`analytics-forecast-analyzer`](./skills/analytics-forecast-analyzer) | Vendor-neutral skill to analytics forecast analyzer and produce prioritized, actionable findings. |
 | [`analytics-funnel-auditor`](./skills/analytics-funnel-auditor) | Vendor-neutral skill to analytics funnel auditor and produce prioritized, actionable findings. |
 | [`analytics-incident-auditor`](./skills/analytics-incident-auditor) | Vendor-neutral skill to analytics incident auditor and produce prioritized, actionable findings. |
+| [`analytics-latency-auditor`](./skills/analytics-latency-auditor) | Vendor-neutral skill to analytics latency auditor and produce prioritized, actionable findings. |
 | [`analytics-migration-analyzer`](./skills/analytics-migration-analyzer) | Vendor-neutral skill to analytics migration analyzer and produce prioritized, actionable findings. |
 | [`analytics-policy-auditor`](./skills/analytics-policy-auditor) | Vendor-neutral skill to analytics policy auditor and produce prioritized, actionable findings. |
 | [`analytics-quota-auditor`](./skills/analytics-quota-auditor) | Vendor-neutral skill to analytics quota auditor and produce prioritized, actionable findings. |
@@ -99,6 +100,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`billing-forecast-analyzer`](./skills/billing-forecast-analyzer) | Vendor-neutral skill to billing forecast analyzer and produce prioritized, actionable findings. |
 | [`billing-funnel-auditor`](./skills/billing-funnel-auditor) | Vendor-neutral skill to billing funnel auditor and produce prioritized, actionable findings. |
 | [`billing-incident-auditor`](./skills/billing-incident-auditor) | Vendor-neutral skill to billing incident auditor and produce prioritized, actionable findings. |
+| [`billing-latency-auditor`](./skills/billing-latency-auditor) | Vendor-neutral skill to billing latency auditor and produce prioritized, actionable findings. |
 | [`billing-migration-analyzer`](./skills/billing-migration-analyzer) | Vendor-neutral skill to billing migration analyzer and produce prioritized, actionable findings. |
 | [`billing-policy-auditor`](./skills/billing-policy-auditor) | Vendor-neutral skill to billing policy auditor and produce prioritized, actionable findings. |
 | [`billing-quota-auditor`](./skills/billing-quota-auditor) | Vendor-neutral skill to billing quota auditor and produce prioritized, actionable findings. |
@@ -458,6 +460,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`release-forecast-analyzer`](./skills/release-forecast-analyzer) | Vendor-neutral skill to release forecast analyzer and produce prioritized, actionable findings. |
 | [`release-funnel-auditor`](./skills/release-funnel-auditor) | Vendor-neutral skill to release funnel auditor and produce prioritized, actionable findings. |
 | [`release-incident-auditor`](./skills/release-incident-auditor) | Vendor-neutral skill to release incident auditor and produce prioritized, actionable findings. |
+| [`release-latency-auditor`](./skills/release-latency-auditor) | Vendor-neutral skill to release latency auditor and produce prioritized, actionable findings. |
 | [`release-migration-analyzer`](./skills/release-migration-analyzer) | Vendor-neutral skill to release migration analyzer and produce prioritized, actionable findings. |
 | [`release-notes-audience-adapter`](./skills/release-notes-audience-adapter) | Vendor-neutral skill to adapt release notes for customer, support, and sales audiences. |
 | [`release-notes-changelog-normalizer`](./skills/release-notes-changelog-normalizer) | Vendor-neutral skill to normalize raw release notes into Keep a Changelog-style entries with consistent headings. |
@@ -509,6 +512,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`security-forecast-analyzer`](./skills/security-forecast-analyzer) | Vendor-neutral skill to security forecast analyzer and produce prioritized, actionable findings. |
 | [`security-funnel-auditor`](./skills/security-funnel-auditor) | Vendor-neutral skill to security funnel auditor and produce prioritized, actionable findings. |
 | [`security-incident-auditor`](./skills/security-incident-auditor) | Vendor-neutral skill to security incident auditor and produce prioritized, actionable findings. |
+| [`security-latency-auditor`](./skills/security-latency-auditor) | Vendor-neutral skill to security latency auditor and produce prioritized, actionable findings. |
 | [`security-migration-analyzer`](./skills/security-migration-analyzer) | Vendor-neutral skill to security migration analyzer and produce prioritized, actionable findings. |
 | [`security-patch-sla-tracker`](./skills/security-patch-sla-tracker) | Vendor-neutral skill to track security patch SLAs and escalate overdue critical vulnerabilities. |
 | [`security-policy-auditor`](./skills/security-policy-auditor) | Vendor-neutral skill to security policy auditor and produce prioritized, actionable findings. |
@@ -539,6 +543,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`support-forecast-analyzer`](./skills/support-forecast-analyzer) | Vendor-neutral skill to support forecast analyzer and produce prioritized, actionable findings. |
 | [`support-funnel-auditor`](./skills/support-funnel-auditor) | Vendor-neutral skill to support funnel auditor and produce prioritized, actionable findings. |
 | [`support-incident-auditor`](./skills/support-incident-auditor) | Vendor-neutral skill to support incident auditor and produce prioritized, actionable findings. |
+| [`support-latency-auditor`](./skills/support-latency-auditor) | Vendor-neutral skill to support latency auditor and produce prioritized, actionable findings. |
 | [`support-macro-gap-analyzer`](./skills/support-macro-gap-analyzer) | Vendor-neutral skill to find support ticket themes lacking macro coverage and draft macro candidates. |
 | [`support-macro-personalizer`](./skills/support-macro-personalizer) | Vendor-neutral skill to render customer support macros with variables, validate placeholders, and output ready-to-send drafts. |
 | [`support-migration-analyzer`](./skills/support-migration-analyzer) | Vendor-neutral skill to support migration analyzer and produce prioritized, actionable findings. |

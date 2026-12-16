@@ -2313,5 +2313,105 @@
     "slug": "pipeline-schema-auditor",
     "title": "Pipeline Schema Auditor",
     "description": "Vendor-neutral skill to pipeline schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "partner-schema-auditor",
+    "title": "Partner Schema Auditor",
+    "description": "Vendor-neutral skill to partner schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "mobile-schema-auditor",
+    "title": "Mobile Schema Auditor",
+    "description": "Vendor-neutral skill to mobile schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "cloud-schema-auditor",
+    "title": "Cloud Schema Auditor",
+    "description": "Vendor-neutral skill to cloud schema auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "api-latency-auditor",
+    "title": "Api Latency Auditor",
+    "description": "Vendor-neutral skill to api latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "billing-latency-auditor",
+    "title": "Billing Latency Auditor",
+    "description": "Vendor-neutral skill to billing latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "support-latency-auditor",
+    "title": "Support Latency Auditor",
+    "description": "Vendor-neutral skill to support latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "security-latency-auditor",
+    "title": "Security Latency Auditor",
+    "description": "Vendor-neutral skill to security latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "release-latency-auditor",
+    "title": "Release Latency Auditor",
+    "description": "Vendor-neutral skill to release latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "analytics-latency-auditor",
+    "title": "Analytics Latency Auditor",
+    "description": "Vendor-neutral skill to analytics latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "ops-latency-auditor",
+    "title": "Ops Latency Auditor",
+    "description": "Vendor-neutral skill to ops latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "growth-latency-auditor",
+    "title": "Growth Latency Auditor",
+    "description": "Vendor-neutral skill to growth latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "data-latency-auditor",
+    "title": "Data Latency Auditor",
+    "description": "Vendor-neutral skill to data latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "infra-latency-auditor",
+    "title": "Infra Latency Auditor",
+    "description": "Vendor-neutral skill to infra latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "product-latency-auditor",
+    "title": "Product Latency Auditor",
+    "description": "Vendor-neutral skill to product latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "sales-latency-auditor",
+    "title": "Sales Latency Auditor",
+    "description": "Vendor-neutral skill to sales latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "finance-latency-auditor",
+    "title": "Finance Latency Auditor",
+    "description": "Vendor-neutral skill to finance latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "privacy-latency-auditor",
+    "title": "Privacy Latency Auditor",
+    "description": "Vendor-neutral skill to privacy latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "identity-latency-auditor",
+    "title": "Identity Latency Auditor",
+    "description": "Vendor-neutral skill to identity latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "catalog-latency-auditor",
+    "title": "Catalog Latency Auditor",
+    "description": "Vendor-neutral skill to catalog latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "pipeline-latency-auditor",
+    "title": "Pipeline Latency Auditor",
+    "description": "Vendor-neutral skill to pipeline latency auditor and produce prioritized, actionable findings."
   }
 ]
