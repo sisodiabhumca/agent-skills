@@ -2413,5 +2413,105 @@
     "slug": "pipeline-latency-auditor",
     "title": "Pipeline Latency Auditor",
     "description": "Vendor-neutral skill to pipeline latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "partner-latency-auditor",
+    "title": "Partner Latency Auditor",
+    "description": "Vendor-neutral skill to partner latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "mobile-latency-auditor",
+    "title": "Mobile Latency Auditor",
+    "description": "Vendor-neutral skill to mobile latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "cloud-latency-auditor",
+    "title": "Cloud Latency Auditor",
+    "description": "Vendor-neutral skill to cloud latency auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "api-cost-auditor",
+    "title": "Api Cost Auditor",
+    "description": "Vendor-neutral skill to api cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "billing-cost-auditor",
+    "title": "Billing Cost Auditor",
+    "description": "Vendor-neutral skill to billing cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "support-cost-auditor",
+    "title": "Support Cost Auditor",
+    "description": "Vendor-neutral skill to support cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "security-cost-auditor",
+    "title": "Security Cost Auditor",
+    "description": "Vendor-neutral skill to security cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "release-cost-auditor",
+    "title": "Release Cost Auditor",
+    "description": "Vendor-neutral skill to release cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "analytics-cost-auditor",
+    "title": "Analytics Cost Auditor",
+    "description": "Vendor-neutral skill to analytics cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "ops-cost-auditor",
+    "title": "Ops Cost Auditor",
+    "description": "Vendor-neutral skill to ops cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "growth-cost-auditor",
+    "title": "Growth Cost Auditor",
+    "description": "Vendor-neutral skill to growth cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "data-cost-auditor",
+    "title": "Data Cost Auditor",
+    "description": "Vendor-neutral skill to data cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "infra-cost-auditor",
+    "title": "Infra Cost Auditor",
+    "description": "Vendor-neutral skill to infra cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "product-cost-auditor",
+    "title": "Product Cost Auditor",
+    "description": "Vendor-neutral skill to product cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "sales-cost-auditor",
+    "title": "Sales Cost Auditor",
+    "description": "Vendor-neutral skill to sales cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "finance-cost-auditor",
+    "title": "Finance Cost Auditor",
+    "description": "Vendor-neutral skill to finance cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "privacy-cost-auditor",
+    "title": "Privacy Cost Auditor",
+    "description": "Vendor-neutral skill to privacy cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "identity-cost-auditor",
+    "title": "Identity Cost Auditor",
+    "description": "Vendor-neutral skill to identity cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "catalog-cost-auditor",
+    "title": "Catalog Cost Auditor",
+    "description": "Vendor-neutral skill to catalog cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "pipeline-cost-auditor",
+    "title": "Pipeline Cost Auditor",
+    "description": "Vendor-neutral skill to pipeline cost auditor and produce prioritized, actionable findings."
   }
 ]
