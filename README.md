@@ -70,6 +70,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`api-consent-analyzer`](./skills/api-consent-analyzer) | Vendor-neutral skill to api consent analyzer and produce prioritized, actionable findings. |
 | [`api-contract-auditor`](./skills/api-contract-auditor) | Vendor-neutral skill to api contract auditor and produce prioritized, actionable findings. |
 | [`api-contract-diff`](./skills/api-contract-diff) | Vendor-neutral skill to compare two OpenAPI 3 specifications and produce a structured contract change report with breaking-change detection. |
+| [`api-cost-auditor`](./skills/api-cost-auditor) | Vendor-neutral skill to api cost auditor and produce prioritized, actionable findings. |
 | [`api-dashboard-analyzer`](./skills/api-dashboard-analyzer) | Vendor-neutral skill to api dashboard analyzer and produce prioritized, actionable findings. |
 | [`api-deprecation-impact-analyzer`](./skills/api-deprecation-impact-analyzer) | Vendor-neutral skill to analyze API deprecation impact on consumers and migration urgency. |
 | [`api-error-budget-tracker`](./skills/api-error-budget-tracker) | Vendor-neutral skill to analyze API reliability metrics and summarize error budget burn with mitigation guidance. |
@@ -96,6 +97,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`billing-budget-analyzer`](./skills/billing-budget-analyzer) | Vendor-neutral skill to billing budget analyzer and produce prioritized, actionable findings. |
 | [`billing-consent-analyzer`](./skills/billing-consent-analyzer) | Vendor-neutral skill to billing consent analyzer and produce prioritized, actionable findings. |
 | [`billing-contract-auditor`](./skills/billing-contract-auditor) | Vendor-neutral skill to billing contract auditor and produce prioritized, actionable findings. |
+| [`billing-cost-auditor`](./skills/billing-cost-auditor) | Vendor-neutral skill to billing cost auditor and produce prioritized, actionable findings. |
 | [`billing-dashboard-analyzer`](./skills/billing-dashboard-analyzer) | Vendor-neutral skill to billing dashboard analyzer and produce prioritized, actionable findings. |
 | [`billing-dispute-triage-assistant`](./skills/billing-dispute-triage-assistant) | Vendor-neutral skill to triage billing disputes and recommend resolution paths with evidence checks. |
 | [`billing-experiment-analyzer`](./skills/billing-experiment-analyzer) | Vendor-neutral skill to billing experiment analyzer and produce prioritized, actionable findings. |
@@ -150,6 +152,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`cloud-forecast-analyzer`](./skills/cloud-forecast-analyzer) | Vendor-neutral skill to cloud forecast analyzer and produce prioritized, actionable findings. |
 | [`cloud-funnel-auditor`](./skills/cloud-funnel-auditor) | Vendor-neutral skill to cloud funnel auditor and produce prioritized, actionable findings. |
 | [`cloud-incident-auditor`](./skills/cloud-incident-auditor) | Vendor-neutral skill to cloud incident auditor and produce prioritized, actionable findings. |
+| [`cloud-latency-auditor`](./skills/cloud-latency-auditor) | Vendor-neutral skill to cloud latency auditor and produce prioritized, actionable findings. |
 | [`cloud-migration-analyzer`](./skills/cloud-migration-analyzer) | Vendor-neutral skill to cloud migration analyzer and produce prioritized, actionable findings. |
 | [`cloud-policy-auditor`](./skills/cloud-policy-auditor) | Vendor-neutral skill to cloud policy auditor and produce prioritized, actionable findings. |
 | [`cloud-quota-auditor`](./skills/cloud-quota-auditor) | Vendor-neutral skill to cloud quota auditor and produce prioritized, actionable findings. |
@@ -343,6 +346,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`mobile-forecast-analyzer`](./skills/mobile-forecast-analyzer) | Vendor-neutral skill to mobile forecast analyzer and produce prioritized, actionable findings. |
 | [`mobile-funnel-auditor`](./skills/mobile-funnel-auditor) | Vendor-neutral skill to mobile funnel auditor and produce prioritized, actionable findings. |
 | [`mobile-incident-auditor`](./skills/mobile-incident-auditor) | Vendor-neutral skill to mobile incident auditor and produce prioritized, actionable findings. |
+| [`mobile-latency-auditor`](./skills/mobile-latency-auditor) | Vendor-neutral skill to mobile latency auditor and produce prioritized, actionable findings. |
 | [`mobile-migration-analyzer`](./skills/mobile-migration-analyzer) | Vendor-neutral skill to mobile migration analyzer and produce prioritized, actionable findings. |
 | [`mobile-policy-auditor`](./skills/mobile-policy-auditor) | Vendor-neutral skill to mobile policy auditor and produce prioritized, actionable findings. |
 | [`mobile-quota-auditor`](./skills/mobile-quota-auditor) | Vendor-neutral skill to mobile quota auditor and produce prioritized, actionable findings. |
@@ -391,6 +395,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`partner-forecast-analyzer`](./skills/partner-forecast-analyzer) | Vendor-neutral skill to partner forecast analyzer and produce prioritized, actionable findings. |
 | [`partner-funnel-auditor`](./skills/partner-funnel-auditor) | Vendor-neutral skill to partner funnel auditor and produce prioritized, actionable findings. |
 | [`partner-incident-auditor`](./skills/partner-incident-auditor) | Vendor-neutral skill to partner incident auditor and produce prioritized, actionable findings. |
+| [`partner-latency-auditor`](./skills/partner-latency-auditor) | Vendor-neutral skill to partner latency auditor and produce prioritized, actionable findings. |
 | [`partner-migration-analyzer`](./skills/partner-migration-analyzer) | Vendor-neutral skill to partner migration analyzer and produce prioritized, actionable findings. |
 | [`partner-policy-auditor`](./skills/partner-policy-auditor) | Vendor-neutral skill to partner policy auditor and produce prioritized, actionable findings. |
 | [`partner-quota-auditor`](./skills/partner-quota-auditor) | Vendor-neutral skill to partner quota auditor and produce prioritized, actionable findings. |
