@@ -303,6 +303,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`infra-budget-analyzer`](./skills/infra-budget-analyzer) | Vendor-neutral skill to infra budget analyzer and produce prioritized, actionable findings. |
 | [`infra-consent-analyzer`](./skills/infra-consent-analyzer) | Vendor-neutral skill to infra consent analyzer and produce prioritized, actionable findings. |
 | [`infra-contract-auditor`](./skills/infra-contract-auditor) | Vendor-neutral skill to infra contract auditor and produce prioritized, actionable findings. |
+| [`infra-cost-auditor`](./skills/infra-cost-auditor) | Vendor-neutral skill to infra cost auditor and produce prioritized, actionable findings. |
 | [`infra-cost-tag-policy-enforcer`](./skills/infra-cost-tag-policy-enforcer) | Vendor-neutral skill to enforce cost-tag policies and list noncompliant resources by owner. |
 | [`infra-dashboard-analyzer`](./skills/infra-dashboard-analyzer) | Vendor-neutral skill to infra dashboard analyzer and produce prioritized, actionable findings. |
 | [`infra-experiment-analyzer`](./skills/infra-experiment-analyzer) | Vendor-neutral skill to infra experiment analyzer and produce prioritized, actionable findings. |
@@ -410,6 +411,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`pipeline-budget-analyzer`](./skills/pipeline-budget-analyzer) | Vendor-neutral skill to pipeline budget analyzer and produce prioritized, actionable findings. |
 | [`pipeline-consent-analyzer`](./skills/pipeline-consent-analyzer) | Vendor-neutral skill to pipeline consent analyzer and produce prioritized, actionable findings. |
 | [`pipeline-contract-auditor`](./skills/pipeline-contract-auditor) | Vendor-neutral skill to pipeline contract auditor and produce prioritized, actionable findings. |
+| [`pipeline-cost-auditor`](./skills/pipeline-cost-auditor) | Vendor-neutral skill to pipeline cost auditor and produce prioritized, actionable findings. |
 | [`pipeline-dashboard-analyzer`](./skills/pipeline-dashboard-analyzer) | Vendor-neutral skill to pipeline dashboard analyzer and produce prioritized, actionable findings. |
 | [`pipeline-experiment-analyzer`](./skills/pipeline-experiment-analyzer) | Vendor-neutral skill to pipeline experiment analyzer and produce prioritized, actionable findings. |
 | [`pipeline-flake-detector`](./skills/pipeline-flake-detector) | Vendor-neutral skill to detect flaky CI jobs from historical run data and suggest stabilization actions. |
@@ -456,6 +458,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`product-budget-analyzer`](./skills/product-budget-analyzer) | Vendor-neutral skill to product budget analyzer and produce prioritized, actionable findings. |
 | [`product-consent-analyzer`](./skills/product-consent-analyzer) | Vendor-neutral skill to product consent analyzer and produce prioritized, actionable findings. |
 | [`product-contract-auditor`](./skills/product-contract-auditor) | Vendor-neutral skill to product contract auditor and produce prioritized, actionable findings. |
+| [`product-cost-auditor`](./skills/product-cost-auditor) | Vendor-neutral skill to product cost auditor and produce prioritized, actionable findings. |
 | [`product-dashboard-analyzer`](./skills/product-dashboard-analyzer) | Vendor-neutral skill to product dashboard analyzer and produce prioritized, actionable findings. |
 | [`product-experiment-analyzer`](./skills/product-experiment-analyzer) | Vendor-neutral skill to product experiment analyzer and produce prioritized, actionable findings. |
 | [`product-feedback-router`](./skills/product-feedback-router) | Vendor-neutral skill to route product feedback to owners with priority and duplicate detection. |
@@ -536,6 +539,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`security-budget-analyzer`](./skills/security-budget-analyzer) | Vendor-neutral skill to security budget analyzer and produce prioritized, actionable findings. |
 | [`security-consent-analyzer`](./skills/security-consent-analyzer) | Vendor-neutral skill to security consent analyzer and produce prioritized, actionable findings. |
 | [`security-contract-auditor`](./skills/security-contract-auditor) | Vendor-neutral skill to security contract auditor and produce prioritized, actionable findings. |
+| [`security-cost-auditor`](./skills/security-cost-auditor) | Vendor-neutral skill to security cost auditor and produce prioritized, actionable findings. |
 | [`security-dashboard-analyzer`](./skills/security-dashboard-analyzer) | Vendor-neutral skill to security dashboard analyzer and produce prioritized, actionable findings. |
 | [`security-exception-expiry-tracker`](./skills/security-exception-expiry-tracker) | Vendor-neutral skill to track security exception expirations and generate remediation reminders. |
 | [`security-experiment-analyzer`](./skills/security-experiment-analyzer) | Vendor-neutral skill to security experiment analyzer and produce prioritized, actionable findings. |
@@ -566,6 +570,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`support-budget-analyzer`](./skills/support-budget-analyzer) | Vendor-neutral skill to support budget analyzer and produce prioritized, actionable findings. |
 | [`support-consent-analyzer`](./skills/support-consent-analyzer) | Vendor-neutral skill to support consent analyzer and produce prioritized, actionable findings. |
 | [`support-contract-auditor`](./skills/support-contract-auditor) | Vendor-neutral skill to support contract auditor and produce prioritized, actionable findings. |
+| [`support-cost-auditor`](./skills/support-cost-auditor) | Vendor-neutral skill to support cost auditor and produce prioritized, actionable findings. |
 | [`support-dashboard-analyzer`](./skills/support-dashboard-analyzer) | Vendor-neutral skill to support dashboard analyzer and produce prioritized, actionable findings. |
 | [`support-deflection-opportunity-finder`](./skills/support-deflection-opportunity-finder) | Vendor-neutral skill to find support deflection opportunities from repetitive ticket patterns. |
 | [`support-escalation-router`](./skills/support-escalation-router) | Vendor-neutral skill to route support escalations based on severity, customer tier, and SLA exposure. |
