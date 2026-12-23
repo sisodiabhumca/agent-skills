@@ -2513,5 +2513,105 @@
     "slug": "pipeline-cost-auditor",
     "title": "Pipeline Cost Auditor",
     "description": "Vendor-neutral skill to pipeline cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "partner-cost-auditor",
+    "title": "Partner Cost Auditor",
+    "description": "Vendor-neutral skill to partner cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "mobile-cost-auditor",
+    "title": "Mobile Cost Auditor",
+    "description": "Vendor-neutral skill to mobile cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "cloud-cost-auditor",
+    "title": "Cloud Cost Auditor",
+    "description": "Vendor-neutral skill to cloud cost auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "api-entitlement-auditor",
+    "title": "Api Entitlement Auditor",
+    "description": "Vendor-neutral skill to api entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "billing-entitlement-auditor",
+    "title": "Billing Entitlement Auditor",
+    "description": "Vendor-neutral skill to billing entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "support-entitlement-auditor",
+    "title": "Support Entitlement Auditor",
+    "description": "Vendor-neutral skill to support entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "security-entitlement-auditor",
+    "title": "Security Entitlement Auditor",
+    "description": "Vendor-neutral skill to security entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "release-entitlement-auditor",
+    "title": "Release Entitlement Auditor",
+    "description": "Vendor-neutral skill to release entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "analytics-entitlement-auditor",
+    "title": "Analytics Entitlement Auditor",
+    "description": "Vendor-neutral skill to analytics entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "ops-entitlement-auditor",
+    "title": "Ops Entitlement Auditor",
+    "description": "Vendor-neutral skill to ops entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "growth-entitlement-auditor",
+    "title": "Growth Entitlement Auditor",
+    "description": "Vendor-neutral skill to growth entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "data-entitlement-auditor",
+    "title": "Data Entitlement Auditor",
+    "description": "Vendor-neutral skill to data entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "infra-entitlement-auditor",
+    "title": "Infra Entitlement Auditor",
+    "description": "Vendor-neutral skill to infra entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "product-entitlement-auditor",
+    "title": "Product Entitlement Auditor",
+    "description": "Vendor-neutral skill to product entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "sales-entitlement-auditor",
+    "title": "Sales Entitlement Auditor",
+    "description": "Vendor-neutral skill to sales entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "finance-entitlement-auditor",
+    "title": "Finance Entitlement Auditor",
+    "description": "Vendor-neutral skill to finance entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "privacy-entitlement-auditor",
+    "title": "Privacy Entitlement Auditor",
+    "description": "Vendor-neutral skill to privacy entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "identity-entitlement-auditor",
+    "title": "Identity Entitlement Auditor",
+    "description": "Vendor-neutral skill to identity entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "catalog-entitlement-auditor",
+    "title": "Catalog Entitlement Auditor",
+    "description": "Vendor-neutral skill to catalog entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "pipeline-entitlement-auditor",
+    "title": "Pipeline Entitlement Auditor",
+    "description": "Vendor-neutral skill to pipeline entitlement auditor and produce prioritized, actionable findings."
   }
 ]
