@@ -237,6 +237,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`finance-contract-auditor`](./skills/finance-contract-auditor) | Vendor-neutral skill to finance contract auditor and produce prioritized, actionable findings. |
 | [`finance-cost-auditor`](./skills/finance-cost-auditor) | Vendor-neutral skill to finance cost auditor and produce prioritized, actionable findings. |
 | [`finance-dashboard-analyzer`](./skills/finance-dashboard-analyzer) | Vendor-neutral skill to finance dashboard analyzer and produce prioritized, actionable findings. |
+| [`finance-entitlement-auditor`](./skills/finance-entitlement-auditor) | Vendor-neutral skill to finance entitlement auditor and produce prioritized, actionable findings. |
 | [`finance-experiment-analyzer`](./skills/finance-experiment-analyzer) | Vendor-neutral skill to finance experiment analyzer and produce prioritized, actionable findings. |
 | [`finance-forecast-analyzer`](./skills/finance-forecast-analyzer) | Vendor-neutral skill to finance forecast analyzer and produce prioritized, actionable findings. |
 | [`finance-funnel-auditor`](./skills/finance-funnel-auditor) | Vendor-neutral skill to finance funnel auditor and produce prioritized, actionable findings. |
@@ -310,6 +311,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`infra-cost-auditor`](./skills/infra-cost-auditor) | Vendor-neutral skill to infra cost auditor and produce prioritized, actionable findings. |
 | [`infra-cost-tag-policy-enforcer`](./skills/infra-cost-tag-policy-enforcer) | Vendor-neutral skill to enforce cost-tag policies and list noncompliant resources by owner. |
 | [`infra-dashboard-analyzer`](./skills/infra-dashboard-analyzer) | Vendor-neutral skill to infra dashboard analyzer and produce prioritized, actionable findings. |
+| [`infra-entitlement-auditor`](./skills/infra-entitlement-auditor) | Vendor-neutral skill to infra entitlement auditor and produce prioritized, actionable findings. |
 | [`infra-experiment-analyzer`](./skills/infra-experiment-analyzer) | Vendor-neutral skill to infra experiment analyzer and produce prioritized, actionable findings. |
 | [`infra-forecast-analyzer`](./skills/infra-forecast-analyzer) | Vendor-neutral skill to infra forecast analyzer and produce prioritized, actionable findings. |
 | [`infra-funnel-auditor`](./skills/infra-funnel-auditor) | Vendor-neutral skill to infra funnel auditor and produce prioritized, actionable findings. |
@@ -445,6 +447,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`privacy-cost-auditor`](./skills/privacy-cost-auditor) | Vendor-neutral skill to privacy cost auditor and produce prioritized, actionable findings. |
 | [`privacy-dashboard-analyzer`](./skills/privacy-dashboard-analyzer) | Vendor-neutral skill to privacy dashboard analyzer and produce prioritized, actionable findings. |
 | [`privacy-dsar-triage-assistant`](./skills/privacy-dsar-triage-assistant) | Vendor-neutral skill to triage data subject requests and map required systems and timelines. |
+| [`privacy-entitlement-auditor`](./skills/privacy-entitlement-auditor) | Vendor-neutral skill to privacy entitlement auditor and produce prioritized, actionable findings. |
 | [`privacy-experiment-analyzer`](./skills/privacy-experiment-analyzer) | Vendor-neutral skill to privacy experiment analyzer and produce prioritized, actionable findings. |
 | [`privacy-forecast-analyzer`](./skills/privacy-forecast-analyzer) | Vendor-neutral skill to privacy forecast analyzer and produce prioritized, actionable findings. |
 | [`privacy-funnel-auditor`](./skills/privacy-funnel-auditor) | Vendor-neutral skill to privacy funnel auditor and produce prioritized, actionable findings. |
@@ -467,6 +470,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`product-contract-auditor`](./skills/product-contract-auditor) | Vendor-neutral skill to product contract auditor and produce prioritized, actionable findings. |
 | [`product-cost-auditor`](./skills/product-cost-auditor) | Vendor-neutral skill to product cost auditor and produce prioritized, actionable findings. |
 | [`product-dashboard-analyzer`](./skills/product-dashboard-analyzer) | Vendor-neutral skill to product dashboard analyzer and produce prioritized, actionable findings. |
+| [`product-entitlement-auditor`](./skills/product-entitlement-auditor) | Vendor-neutral skill to product entitlement auditor and produce prioritized, actionable findings. |
 | [`product-experiment-analyzer`](./skills/product-experiment-analyzer) | Vendor-neutral skill to product experiment analyzer and produce prioritized, actionable findings. |
 | [`product-feedback-router`](./skills/product-feedback-router) | Vendor-neutral skill to route product feedback to owners with priority and duplicate detection. |
 | [`product-forecast-analyzer`](./skills/product-forecast-analyzer) | Vendor-neutral skill to product forecast analyzer and produce prioritized, actionable findings. |
@@ -526,6 +530,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`sales-contract-auditor`](./skills/sales-contract-auditor) | Vendor-neutral skill to sales contract auditor and produce prioritized, actionable findings. |
 | [`sales-cost-auditor`](./skills/sales-cost-auditor) | Vendor-neutral skill to sales cost auditor and produce prioritized, actionable findings. |
 | [`sales-dashboard-analyzer`](./skills/sales-dashboard-analyzer) | Vendor-neutral skill to sales dashboard analyzer and produce prioritized, actionable findings. |
+| [`sales-entitlement-auditor`](./skills/sales-entitlement-auditor) | Vendor-neutral skill to sales entitlement auditor and produce prioritized, actionable findings. |
 | [`sales-experiment-analyzer`](./skills/sales-experiment-analyzer) | Vendor-neutral skill to sales experiment analyzer and produce prioritized, actionable findings. |
 | [`sales-forecast-analyzer`](./skills/sales-forecast-analyzer) | Vendor-neutral skill to sales forecast analyzer and produce prioritized, actionable findings. |
 | [`sales-forecast-bias-checker`](./skills/sales-forecast-bias-checker) | Vendor-neutral skill to detect systematic forecast bias by rep, segment, and stage. |
