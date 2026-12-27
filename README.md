@@ -44,6 +44,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`ai-prompt-regression-tracker`](./skills/ai-prompt-regression-tracker) | Vendor-neutral skill to track prompt regressions across model versions with tagged eval outcomes. |
 | [`alert-fatigue-analyzer`](./skills/alert-fatigue-analyzer) | Vendor-neutral skill to analyze noisy alerts and recommend threshold and routing changes. |
 | [`analytics-access-analyzer`](./skills/analytics-access-analyzer) | Vendor-neutral skill to analytics access analyzer and produce prioritized, actionable findings. |
+| [`analytics-alert-auditor`](./skills/analytics-alert-auditor) | Vendor-neutral skill to analytics alert auditor and produce prioritized, actionable findings. |
 | [`analytics-backlog-analyzer`](./skills/analytics-backlog-analyzer) | Vendor-neutral skill to analytics backlog analyzer and produce prioritized, actionable findings. |
 | [`analytics-budget-analyzer`](./skills/analytics-budget-analyzer) | Vendor-neutral skill to analytics budget analyzer and produce prioritized, actionable findings. |
 | [`analytics-consent-analyzer`](./skills/analytics-consent-analyzer) | Vendor-neutral skill to analytics consent analyzer and produce prioritized, actionable findings. |
@@ -257,6 +258,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`fraud-signal-prioritizer`](./skills/fraud-signal-prioritizer) | Vendor-neutral skill to prioritize fraud signals by confidence, exposure, and investigation cost. |
 | [`governance-policy-gap-finder`](./skills/governance-policy-gap-finder) | Vendor-neutral skill to find governance policy gaps against current system ownership and controls. |
 | [`growth-access-analyzer`](./skills/growth-access-analyzer) | Vendor-neutral skill to growth access analyzer and produce prioritized, actionable findings. |
+| [`growth-alert-auditor`](./skills/growth-alert-auditor) | Vendor-neutral skill to growth alert auditor and produce prioritized, actionable findings. |
 | [`growth-backlog-analyzer`](./skills/growth-backlog-analyzer) | Vendor-neutral skill to growth backlog analyzer and produce prioritized, actionable findings. |
 | [`growth-budget-analyzer`](./skills/growth-budget-analyzer) | Vendor-neutral skill to growth budget analyzer and produce prioritized, actionable findings. |
 | [`growth-consent-analyzer`](./skills/growth-consent-analyzer) | Vendor-neutral skill to growth consent analyzer and produce prioritized, actionable findings. |
@@ -375,6 +377,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`oncall-handoff-summarizer`](./skills/oncall-handoff-summarizer) | Vendor-neutral skill to summarize on-call handoffs with open incidents, risks, and follow-up tasks. |
 | [`oncall-runbook-executor`](./skills/oncall-runbook-executor) | Use during an incident or routine on-call task to execute a YAML-defined runbook step by step. |
 | [`ops-access-analyzer`](./skills/ops-access-analyzer) | Vendor-neutral skill to ops access analyzer and produce prioritized, actionable findings. |
+| [`ops-alert-auditor`](./skills/ops-alert-auditor) | Vendor-neutral skill to ops alert auditor and produce prioritized, actionable findings. |
 | [`ops-backlog-analyzer`](./skills/ops-backlog-analyzer) | Vendor-neutral skill to ops backlog analyzer and produce prioritized, actionable findings. |
 | [`ops-budget-analyzer`](./skills/ops-budget-analyzer) | Vendor-neutral skill to ops budget analyzer and produce prioritized, actionable findings. |
 | [`ops-consent-analyzer`](./skills/ops-consent-analyzer) | Vendor-neutral skill to ops consent analyzer and produce prioritized, actionable findings. |
@@ -497,6 +500,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`quota-forecast-builder`](./skills/quota-forecast-builder) | Vendor-neutral skill to forecast sales quota attainment from pipeline stage and historical conversion. |
 | [`regulatory-guardrail-checker`](./skills/regulatory-guardrail-checker) | Use to screen a feature spec or product change for compliance risks across GDPR, CCPA, HIPAA, PCI-DSS, SOC2, and accessibility (WCAG 2.2). |
 | [`release-access-analyzer`](./skills/release-access-analyzer) | Vendor-neutral skill to release access analyzer and produce prioritized, actionable findings. |
+| [`release-alert-auditor`](./skills/release-alert-auditor) | Vendor-neutral skill to release alert auditor and produce prioritized, actionable findings. |
 | [`release-backlog-analyzer`](./skills/release-backlog-analyzer) | Vendor-neutral skill to release backlog analyzer and produce prioritized, actionable findings. |
 | [`release-budget-analyzer`](./skills/release-budget-analyzer) | Vendor-neutral skill to release budget analyzer and produce prioritized, actionable findings. |
 | [`release-consent-analyzer`](./skills/release-consent-analyzer) | Vendor-neutral skill to release consent analyzer and produce prioritized, actionable findings. |
@@ -553,6 +557,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`schema-migration-risk-checker`](./skills/schema-migration-risk-checker) | Vendor-neutral skill to assess database schema migration risk from lock time, size, and dependency usage. |
 | [`secrets-rotation-planner`](./skills/secrets-rotation-planner) | Vendor-neutral skill to plan credential rotations based on age, exposure, and dependency blast radius. |
 | [`security-access-analyzer`](./skills/security-access-analyzer) | Vendor-neutral skill to security access analyzer and produce prioritized, actionable findings. |
+| [`security-alert-auditor`](./skills/security-alert-auditor) | Vendor-neutral skill to security alert auditor and produce prioritized, actionable findings. |
 | [`security-backlog-analyzer`](./skills/security-backlog-analyzer) | Vendor-neutral skill to security backlog analyzer and produce prioritized, actionable findings. |
 | [`security-budget-analyzer`](./skills/security-budget-analyzer) | Vendor-neutral skill to security budget analyzer and produce prioritized, actionable findings. |
 | [`security-consent-analyzer`](./skills/security-consent-analyzer) | Vendor-neutral skill to security consent analyzer and produce prioritized, actionable findings. |

@@ -2613,5 +2613,105 @@
     "slug": "pipeline-entitlement-auditor",
     "title": "Pipeline Entitlement Auditor",
     "description": "Vendor-neutral skill to pipeline entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "partner-entitlement-auditor",
+    "title": "Partner Entitlement Auditor",
+    "description": "Vendor-neutral skill to partner entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "mobile-entitlement-auditor",
+    "title": "Mobile Entitlement Auditor",
+    "description": "Vendor-neutral skill to mobile entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "cloud-entitlement-auditor",
+    "title": "Cloud Entitlement Auditor",
+    "description": "Vendor-neutral skill to cloud entitlement auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "api-alert-auditor",
+    "title": "Api Alert Auditor",
+    "description": "Vendor-neutral skill to api alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "billing-alert-auditor",
+    "title": "Billing Alert Auditor",
+    "description": "Vendor-neutral skill to billing alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "support-alert-auditor",
+    "title": "Support Alert Auditor",
+    "description": "Vendor-neutral skill to support alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "security-alert-auditor",
+    "title": "Security Alert Auditor",
+    "description": "Vendor-neutral skill to security alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "release-alert-auditor",
+    "title": "Release Alert Auditor",
+    "description": "Vendor-neutral skill to release alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "analytics-alert-auditor",
+    "title": "Analytics Alert Auditor",
+    "description": "Vendor-neutral skill to analytics alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "ops-alert-auditor",
+    "title": "Ops Alert Auditor",
+    "description": "Vendor-neutral skill to ops alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "growth-alert-auditor",
+    "title": "Growth Alert Auditor",
+    "description": "Vendor-neutral skill to growth alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "data-alert-auditor",
+    "title": "Data Alert Auditor",
+    "description": "Vendor-neutral skill to data alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "infra-alert-auditor",
+    "title": "Infra Alert Auditor",
+    "description": "Vendor-neutral skill to infra alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "product-alert-auditor",
+    "title": "Product Alert Auditor",
+    "description": "Vendor-neutral skill to product alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "sales-alert-auditor",
+    "title": "Sales Alert Auditor",
+    "description": "Vendor-neutral skill to sales alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "finance-alert-auditor",
+    "title": "Finance Alert Auditor",
+    "description": "Vendor-neutral skill to finance alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "privacy-alert-auditor",
+    "title": "Privacy Alert Auditor",
+    "description": "Vendor-neutral skill to privacy alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "identity-alert-auditor",
+    "title": "Identity Alert Auditor",
+    "description": "Vendor-neutral skill to identity alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "catalog-alert-auditor",
+    "title": "Catalog Alert Auditor",
+    "description": "Vendor-neutral skill to catalog alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "pipeline-alert-auditor",
+    "title": "Pipeline Alert Auditor",
+    "description": "Vendor-neutral skill to pipeline alert auditor and produce prioritized, actionable findings."
   }
 ]
