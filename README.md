@@ -65,6 +65,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`analytics-usage-analyzer`](./skills/analytics-usage-analyzer) | Vendor-neutral skill to analytics usage analyzer and produce prioritized, actionable findings. |
 | [`analytics-webhook-analyzer`](./skills/analytics-webhook-analyzer) | Vendor-neutral skill to analytics webhook analyzer and produce prioritized, actionable findings. |
 | [`api-access-analyzer`](./skills/api-access-analyzer) | Vendor-neutral skill to api access analyzer and produce prioritized, actionable findings. |
+| [`api-alert-auditor`](./skills/api-alert-auditor) | Vendor-neutral skill to api alert auditor and produce prioritized, actionable findings. |
 | [`api-backlog-analyzer`](./skills/api-backlog-analyzer) | Vendor-neutral skill to api backlog analyzer and produce prioritized, actionable findings. |
 | [`api-budget-analyzer`](./skills/api-budget-analyzer) | Vendor-neutral skill to api budget analyzer and produce prioritized, actionable findings. |
 | [`api-changelog-impact-analyzer`](./skills/api-changelog-impact-analyzer) | Vendor-neutral skill for analyzing an API changelog and identifying likely breaking changes and downstream impacts. |
@@ -96,6 +97,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`backlog-prioritization-assistant`](./skills/backlog-prioritization-assistant) | Vendor-neutral skill to prioritize a backlog using configurable scoring (RICE/WSJF-style) and produce a ranked list with rationale. |
 | [`backup-restore-readiness-auditor`](./skills/backup-restore-readiness-auditor) | Vendor-neutral skill to audit backup coverage and restore-test freshness for critical systems. |
 | [`billing-access-analyzer`](./skills/billing-access-analyzer) | Vendor-neutral skill to billing access analyzer and produce prioritized, actionable findings. |
+| [`billing-alert-auditor`](./skills/billing-alert-auditor) | Vendor-neutral skill to billing alert auditor and produce prioritized, actionable findings. |
 | [`billing-backlog-analyzer`](./skills/billing-backlog-analyzer) | Vendor-neutral skill to billing backlog analyzer and produce prioritized, actionable findings. |
 | [`billing-budget-analyzer`](./skills/billing-budget-analyzer) | Vendor-neutral skill to billing budget analyzer and produce prioritized, actionable findings. |
 | [`billing-consent-analyzer`](./skills/billing-consent-analyzer) | Vendor-neutral skill to billing consent analyzer and produce prioritized, actionable findings. |
@@ -154,6 +156,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`cloud-cost-tag-coverage-auditor`](./skills/cloud-cost-tag-coverage-auditor) | Audit cloud resource export data for missing or invalid cost allocation tags and output a vendor-neutral remediation plan. |
 | [`cloud-dashboard-analyzer`](./skills/cloud-dashboard-analyzer) | Vendor-neutral skill to cloud dashboard analyzer and produce prioritized, actionable findings. |
 | [`cloud-dependency-analyzer`](./skills/cloud-dependency-analyzer) | Vendor-neutral skill to cloud dependency analyzer and produce prioritized, actionable findings. |
+| [`cloud-entitlement-auditor`](./skills/cloud-entitlement-auditor) | Vendor-neutral skill to cloud entitlement auditor and produce prioritized, actionable findings. |
 | [`cloud-experiment-analyzer`](./skills/cloud-experiment-analyzer) | Vendor-neutral skill to cloud experiment analyzer and produce prioritized, actionable findings. |
 | [`cloud-forecast-analyzer`](./skills/cloud-forecast-analyzer) | Vendor-neutral skill to cloud forecast analyzer and produce prioritized, actionable findings. |
 | [`cloud-funnel-auditor`](./skills/cloud-funnel-auditor) | Vendor-neutral skill to cloud funnel auditor and produce prioritized, actionable findings. |
@@ -184,6 +187,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`customer-reference-request-triager`](./skills/customer-reference-request-triager) | Vendor-neutral skill to triage reference requests by account fit, risk, and sales urgency. |
 | [`customer-success-playbook-matcher`](./skills/customer-success-playbook-matcher) | Vendor-neutral skill to match accounts to success playbooks using health and lifecycle signals. |
 | [`data-access-analyzer`](./skills/data-access-analyzer) | Vendor-neutral skill to data access analyzer and produce prioritized, actionable findings. |
+| [`data-alert-auditor`](./skills/data-alert-auditor) | Vendor-neutral skill to data alert auditor and produce prioritized, actionable findings. |
 | [`data-backlog-analyzer`](./skills/data-backlog-analyzer) | Vendor-neutral skill to data backlog analyzer and produce prioritized, actionable findings. |
 | [`data-budget-analyzer`](./skills/data-budget-analyzer) | Vendor-neutral skill to data budget analyzer and produce prioritized, actionable findings. |
 | [`data-catalog-coverage-auditor`](./skills/data-catalog-coverage-auditor) | Vendor-neutral skill to audit data catalog coverage for critical tables and ownership gaps. |
@@ -590,6 +594,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`status-page-comms-drafter`](./skills/status-page-comms-drafter) | Vendor-neutral skill to draft status page updates from incident timelines and customer impact data. |
 | [`subscription-downgrade-risk-scorer`](./skills/subscription-downgrade-risk-scorer) | Vendor-neutral skill to score downgrade risk from product usage and support interaction signals. |
 | [`support-access-analyzer`](./skills/support-access-analyzer) | Vendor-neutral skill to support access analyzer and produce prioritized, actionable findings. |
+| [`support-alert-auditor`](./skills/support-alert-auditor) | Vendor-neutral skill to support alert auditor and produce prioritized, actionable findings. |
 | [`support-backlog-analyzer`](./skills/support-backlog-analyzer) | Vendor-neutral skill to support backlog analyzer and produce prioritized, actionable findings. |
 | [`support-budget-analyzer`](./skills/support-budget-analyzer) | Vendor-neutral skill to support budget analyzer and produce prioritized, actionable findings. |
 | [`support-consent-analyzer`](./skills/support-consent-analyzer) | Vendor-neutral skill to support consent analyzer and produce prioritized, actionable findings. |
