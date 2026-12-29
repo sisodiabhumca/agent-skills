@@ -126,6 +126,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`capacity-planning-signal-analyzer`](./skills/capacity-planning-signal-analyzer) | Vendor-neutral skill to synthesize utilization trends and forecast capacity risks for platform teams. |
 | [`capacity-reservation-optimizer`](./skills/capacity-reservation-optimizer) | Vendor-neutral skill to optimize capacity reservations from forecast demand and utilization history. |
 | [`catalog-access-analyzer`](./skills/catalog-access-analyzer) | Vendor-neutral skill to catalog access analyzer and produce prioritized, actionable findings. |
+| [`catalog-alert-auditor`](./skills/catalog-alert-auditor) | Vendor-neutral skill to catalog alert auditor and produce prioritized, actionable findings. |
 | [`catalog-backlog-analyzer`](./skills/catalog-backlog-analyzer) | Vendor-neutral skill to catalog backlog analyzer and produce prioritized, actionable findings. |
 | [`catalog-budget-analyzer`](./skills/catalog-budget-analyzer) | Vendor-neutral skill to catalog budget analyzer and produce prioritized, actionable findings. |
 | [`catalog-consent-analyzer`](./skills/catalog-consent-analyzer) | Vendor-neutral skill to catalog consent analyzer and produce prioritized, actionable findings. |
@@ -314,6 +315,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`incident-timeline-builder`](./skills/incident-timeline-builder) | Vendor-neutral skill to turn semi-structured incident logs into a normalized chronological timeline with clusters and gaps. |
 | [`incident-timeline-normalizer`](./skills/incident-timeline-normalizer) | Vendor-neutral skill to normalize incident event logs into an ordered timeline and compute phase durations. |
 | [`infra-access-analyzer`](./skills/infra-access-analyzer) | Vendor-neutral skill to infra access analyzer and produce prioritized, actionable findings. |
+| [`infra-alert-auditor`](./skills/infra-alert-auditor) | Vendor-neutral skill to infra alert auditor and produce prioritized, actionable findings. |
 | [`infra-backlog-analyzer`](./skills/infra-backlog-analyzer) | Vendor-neutral skill to infra backlog analyzer and produce prioritized, actionable findings. |
 | [`infra-budget-analyzer`](./skills/infra-budget-analyzer) | Vendor-neutral skill to infra budget analyzer and produce prioritized, actionable findings. |
 | [`infra-consent-analyzer`](./skills/infra-consent-analyzer) | Vendor-neutral skill to infra consent analyzer and produce prioritized, actionable findings. |
@@ -360,6 +362,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`mobile-crash-triage-assistant`](./skills/mobile-crash-triage-assistant) | Vendor-neutral skill to triage mobile crash clusters by release, device, and customer impact. |
 | [`mobile-dashboard-analyzer`](./skills/mobile-dashboard-analyzer) | Vendor-neutral skill to mobile dashboard analyzer and produce prioritized, actionable findings. |
 | [`mobile-dependency-analyzer`](./skills/mobile-dependency-analyzer) | Vendor-neutral skill to mobile dependency analyzer and produce prioritized, actionable findings. |
+| [`mobile-entitlement-auditor`](./skills/mobile-entitlement-auditor) | Vendor-neutral skill to mobile entitlement auditor and produce prioritized, actionable findings. |
 | [`mobile-experiment-analyzer`](./skills/mobile-experiment-analyzer) | Vendor-neutral skill to mobile experiment analyzer and produce prioritized, actionable findings. |
 | [`mobile-forecast-analyzer`](./skills/mobile-forecast-analyzer) | Vendor-neutral skill to mobile forecast analyzer and produce prioritized, actionable findings. |
 | [`mobile-funnel-auditor`](./skills/mobile-funnel-auditor) | Vendor-neutral skill to mobile funnel auditor and produce prioritized, actionable findings. |
@@ -412,6 +415,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`partner-cost-auditor`](./skills/partner-cost-auditor) | Vendor-neutral skill to partner cost auditor and produce prioritized, actionable findings. |
 | [`partner-dashboard-analyzer`](./skills/partner-dashboard-analyzer) | Vendor-neutral skill to partner dashboard analyzer and produce prioritized, actionable findings. |
 | [`partner-dependency-analyzer`](./skills/partner-dependency-analyzer) | Vendor-neutral skill to partner dependency analyzer and produce prioritized, actionable findings. |
+| [`partner-entitlement-auditor`](./skills/partner-entitlement-auditor) | Vendor-neutral skill to partner entitlement auditor and produce prioritized, actionable findings. |
 | [`partner-experiment-analyzer`](./skills/partner-experiment-analyzer) | Vendor-neutral skill to partner experiment analyzer and produce prioritized, actionable findings. |
 | [`partner-forecast-analyzer`](./skills/partner-forecast-analyzer) | Vendor-neutral skill to partner forecast analyzer and produce prioritized, actionable findings. |
 | [`partner-funnel-auditor`](./skills/partner-funnel-auditor) | Vendor-neutral skill to partner funnel auditor and produce prioritized, actionable findings. |
@@ -427,6 +431,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`payment-failure-recovery-advisor`](./skills/payment-failure-recovery-advisor) | Vendor-neutral skill to recommend payment failure recovery actions by decline code and customer tier. |
 | [`permission-creep-detector`](./skills/permission-creep-detector) | Vendor-neutral skill to detect permission creep from unused grants and role expansion patterns. |
 | [`pipeline-access-analyzer`](./skills/pipeline-access-analyzer) | Vendor-neutral skill to pipeline access analyzer and produce prioritized, actionable findings. |
+| [`pipeline-alert-auditor`](./skills/pipeline-alert-auditor) | Vendor-neutral skill to pipeline alert auditor and produce prioritized, actionable findings. |
 | [`pipeline-backlog-analyzer`](./skills/pipeline-backlog-analyzer) | Vendor-neutral skill to pipeline backlog analyzer and produce prioritized, actionable findings. |
 | [`pipeline-budget-analyzer`](./skills/pipeline-budget-analyzer) | Vendor-neutral skill to pipeline budget analyzer and produce prioritized, actionable findings. |
 | [`pipeline-consent-analyzer`](./skills/pipeline-consent-analyzer) | Vendor-neutral skill to pipeline consent analyzer and produce prioritized, actionable findings. |
