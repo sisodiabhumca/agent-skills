@@ -239,6 +239,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`feature-request-deduplicator`](./skills/feature-request-deduplicator) | Vendor-neutral skill to cluster duplicate feature requests and summarize merged customer demand. |
 | [`feature-usage-adoption-scorer`](./skills/feature-usage-adoption-scorer) | Vendor-neutral skill to score feature adoption depth across cohorts and recommend enablement actions. |
 | [`finance-access-analyzer`](./skills/finance-access-analyzer) | Vendor-neutral skill to finance access analyzer and produce prioritized, actionable findings. |
+| [`finance-alert-auditor`](./skills/finance-alert-auditor) | Vendor-neutral skill to finance alert auditor and produce prioritized, actionable findings. |
 | [`finance-backlog-analyzer`](./skills/finance-backlog-analyzer) | Vendor-neutral skill to finance backlog analyzer and produce prioritized, actionable findings. |
 | [`finance-budget-analyzer`](./skills/finance-budget-analyzer) | Vendor-neutral skill to finance budget analyzer and produce prioritized, actionable findings. |
 | [`finance-consent-analyzer`](./skills/finance-consent-analyzer) | Vendor-neutral skill to finance consent analyzer and produce prioritized, actionable findings. |
@@ -286,6 +287,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`growth-webhook-analyzer`](./skills/growth-webhook-analyzer) | Vendor-neutral skill to growth webhook analyzer and produce prioritized, actionable findings. |
 | [`http-api-smoke-tester`](./skills/http-api-smoke-tester) | Run a vendor-neutral HTTP API smoke test plan (requests + assertions) and emit a compact pass/fail report. |
 | [`identity-access-analyzer`](./skills/identity-access-analyzer) | Vendor-neutral skill to identity access analyzer and produce prioritized, actionable findings. |
+| [`identity-alert-auditor`](./skills/identity-alert-auditor) | Vendor-neutral skill to identity alert auditor and produce prioritized, actionable findings. |
 | [`identity-backlog-analyzer`](./skills/identity-backlog-analyzer) | Vendor-neutral skill to identity backlog analyzer and produce prioritized, actionable findings. |
 | [`identity-budget-analyzer`](./skills/identity-budget-analyzer) | Vendor-neutral skill to identity budget analyzer and produce prioritized, actionable findings. |
 | [`identity-consent-analyzer`](./skills/identity-consent-analyzer) | Vendor-neutral skill to identity consent analyzer and produce prioritized, actionable findings. |
@@ -457,6 +459,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`pr-review-summarizer`](./skills/pr-review-summarizer) | Use when reviewing a code pull request or merge request. |
 | [`pricing-experiment-readout-builder`](./skills/pricing-experiment-readout-builder) | Vendor-neutral skill to summarize pricing experiment outcomes with guardrails and rollout recommendations. |
 | [`privacy-access-analyzer`](./skills/privacy-access-analyzer) | Vendor-neutral skill to privacy access analyzer and produce prioritized, actionable findings. |
+| [`privacy-alert-auditor`](./skills/privacy-alert-auditor) | Vendor-neutral skill to privacy alert auditor and produce prioritized, actionable findings. |
 | [`privacy-backlog-analyzer`](./skills/privacy-backlog-analyzer) | Vendor-neutral skill to privacy backlog analyzer and produce prioritized, actionable findings. |
 | [`privacy-budget-analyzer`](./skills/privacy-budget-analyzer) | Vendor-neutral skill to privacy budget analyzer and produce prioritized, actionable findings. |
 | [`privacy-consent-analyzer`](./skills/privacy-consent-analyzer) | Vendor-neutral skill to privacy consent analyzer and produce prioritized, actionable findings. |
@@ -480,6 +483,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`privacy-webhook-analyzer`](./skills/privacy-webhook-analyzer) | Vendor-neutral skill to privacy webhook analyzer and produce prioritized, actionable findings. |
 | [`procurement-rfp-comparator`](./skills/procurement-rfp-comparator) | Vendor-neutral skill to compare vendor RFP responses against weighted evaluation criteria. |
 | [`product-access-analyzer`](./skills/product-access-analyzer) | Vendor-neutral skill to product access analyzer and produce prioritized, actionable findings. |
+| [`product-alert-auditor`](./skills/product-alert-auditor) | Vendor-neutral skill to product alert auditor and produce prioritized, actionable findings. |
 | [`product-analytics-investigator`](./skills/product-analytics-investigator) | Use when a PM, data PM, or analyst needs to investigate product metrics in Amplitude or Mixpanel — diagnosing drops in activation, retention, or funnel conversion, or attributing changes to releases, segments, or experiments. |
 | [`product-backlog-analyzer`](./skills/product-backlog-analyzer) | Vendor-neutral skill to product backlog analyzer and produce prioritized, actionable findings. |
 | [`product-budget-analyzer`](./skills/product-budget-analyzer) | Vendor-neutral skill to product budget analyzer and produce prioritized, actionable findings. |
@@ -541,6 +545,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`runbook-freshness-auditor`](./skills/runbook-freshness-auditor) | Vendor-neutral skill to identify stale runbooks and recommend updates based on recent incidents and ownership gaps. |
 | [`saas-spend-optimizer`](./skills/saas-spend-optimizer) | Use to analyze SaaS billing/usage exports (Zuora, Stripe, vendor invoices) and surface optimization opportunities — unused seats, duplicate tools, over-provisioned tiers, autorenewals coming up, and ARR-at-risk. |
 | [`sales-access-analyzer`](./skills/sales-access-analyzer) | Vendor-neutral skill to sales access analyzer and produce prioritized, actionable findings. |
+| [`sales-alert-auditor`](./skills/sales-alert-auditor) | Vendor-neutral skill to sales alert auditor and produce prioritized, actionable findings. |
 | [`sales-backlog-analyzer`](./skills/sales-backlog-analyzer) | Vendor-neutral skill to sales backlog analyzer and produce prioritized, actionable findings. |
 | [`sales-budget-analyzer`](./skills/sales-budget-analyzer) | Vendor-neutral skill to sales budget analyzer and produce prioritized, actionable findings. |
 | [`sales-call-objection-clusterer`](./skills/sales-call-objection-clusterer) | Vendor-neutral skill to cluster sales call objections and extract response patterns for enablement. |
