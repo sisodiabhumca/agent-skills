@@ -70,6 +70,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`api-budget-analyzer`](./skills/api-budget-analyzer) | Vendor-neutral skill to api budget analyzer and produce prioritized, actionable findings. |
 | [`api-changelog-impact-analyzer`](./skills/api-changelog-impact-analyzer) | Vendor-neutral skill for analyzing an API changelog and identifying likely breaking changes and downstream impacts. |
 | [`api-changelog-summarizer`](./skills/api-changelog-summarizer) | Vendor-neutral skill to convert an API diff (before/after schemas or endpoints) into a structured changelog with breaking changes and migration guidance. |
+| [`api-cohort-auditor`](./skills/api-cohort-auditor) | Vendor-neutral skill to api cohort auditor and produce prioritized, actionable findings. |
 | [`api-consent-analyzer`](./skills/api-consent-analyzer) | Vendor-neutral skill to api consent analyzer and produce prioritized, actionable findings. |
 | [`api-contract-auditor`](./skills/api-contract-auditor) | Vendor-neutral skill to api contract auditor and produce prioritized, actionable findings. |
 | [`api-contract-diff`](./skills/api-contract-diff) | Vendor-neutral skill to compare two OpenAPI 3 specifications and produce a structured contract change report with breaking-change detection. |
@@ -100,6 +101,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`billing-alert-auditor`](./skills/billing-alert-auditor) | Vendor-neutral skill to billing alert auditor and produce prioritized, actionable findings. |
 | [`billing-backlog-analyzer`](./skills/billing-backlog-analyzer) | Vendor-neutral skill to billing backlog analyzer and produce prioritized, actionable findings. |
 | [`billing-budget-analyzer`](./skills/billing-budget-analyzer) | Vendor-neutral skill to billing budget analyzer and produce prioritized, actionable findings. |
+| [`billing-cohort-auditor`](./skills/billing-cohort-auditor) | Vendor-neutral skill to billing cohort auditor and produce prioritized, actionable findings. |
 | [`billing-consent-analyzer`](./skills/billing-consent-analyzer) | Vendor-neutral skill to billing consent analyzer and produce prioritized, actionable findings. |
 | [`billing-contract-auditor`](./skills/billing-contract-auditor) | Vendor-neutral skill to billing contract auditor and produce prioritized, actionable findings. |
 | [`billing-cost-auditor`](./skills/billing-cost-auditor) | Vendor-neutral skill to billing cost auditor and produce prioritized, actionable findings. |
@@ -149,6 +151,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`change-request-risk-scorer`](./skills/change-request-risk-scorer) | Vendor-neutral skill to score change requests using blast radius, rollback readiness, and dependency impact. |
 | [`churn-winback-offer-ranker`](./skills/churn-winback-offer-ranker) | Vendor-neutral skill to rank winback offers by expected save rate and margin impact. |
 | [`cloud-access-analyzer`](./skills/cloud-access-analyzer) | Vendor-neutral skill to cloud access analyzer and produce prioritized, actionable findings. |
+| [`cloud-alert-auditor`](./skills/cloud-alert-auditor) | Vendor-neutral skill to cloud alert auditor and produce prioritized, actionable findings. |
 | [`cloud-backlog-analyzer`](./skills/cloud-backlog-analyzer) | Vendor-neutral skill to cloud backlog analyzer and produce prioritized, actionable findings. |
 | [`cloud-budget-analyzer`](./skills/cloud-budget-analyzer) | Vendor-neutral skill to cloud budget analyzer and produce prioritized, actionable findings. |
 | [`cloud-consent-analyzer`](./skills/cloud-consent-analyzer) | Vendor-neutral skill to cloud consent analyzer and produce prioritized, actionable findings. |
@@ -356,6 +359,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`meeting-decision-log-extractor`](./skills/meeting-decision-log-extractor) | Vendor-neutral skill to extract decisions and action items from a meeting transcript and produce a decision log plus an action register. |
 | [`meeting-notes-distiller`](./skills/meeting-notes-distiller) | Use when given a meeting transcript or raw notes to produce a structured summary — decisions made, action items (with owner + due date), risks/blockers, open questions, and a follow-up email draft. |
 | [`mobile-access-analyzer`](./skills/mobile-access-analyzer) | Vendor-neutral skill to mobile access analyzer and produce prioritized, actionable findings. |
+| [`mobile-alert-auditor`](./skills/mobile-alert-auditor) | Vendor-neutral skill to mobile alert auditor and produce prioritized, actionable findings. |
 | [`mobile-backlog-analyzer`](./skills/mobile-backlog-analyzer) | Vendor-neutral skill to mobile backlog analyzer and produce prioritized, actionable findings. |
 | [`mobile-budget-analyzer`](./skills/mobile-budget-analyzer) | Vendor-neutral skill to mobile budget analyzer and produce prioritized, actionable findings. |
 | [`mobile-consent-analyzer`](./skills/mobile-consent-analyzer) | Vendor-neutral skill to mobile consent analyzer and produce prioritized, actionable findings. |
@@ -607,6 +611,7 @@ The table below is auto-generated from each skill's `SKILL.md` frontmatter. Run 
 | [`support-alert-auditor`](./skills/support-alert-auditor) | Vendor-neutral skill to support alert auditor and produce prioritized, actionable findings. |
 | [`support-backlog-analyzer`](./skills/support-backlog-analyzer) | Vendor-neutral skill to support backlog analyzer and produce prioritized, actionable findings. |
 | [`support-budget-analyzer`](./skills/support-budget-analyzer) | Vendor-neutral skill to support budget analyzer and produce prioritized, actionable findings. |
+| [`support-cohort-auditor`](./skills/support-cohort-auditor) | Vendor-neutral skill to support cohort auditor and produce prioritized, actionable findings. |
 | [`support-consent-analyzer`](./skills/support-consent-analyzer) | Vendor-neutral skill to support consent analyzer and produce prioritized, actionable findings. |
 | [`support-contract-auditor`](./skills/support-contract-auditor) | Vendor-neutral skill to support contract auditor and produce prioritized, actionable findings. |
 | [`support-cost-auditor`](./skills/support-cost-auditor) | Vendor-neutral skill to support cost auditor and produce prioritized, actionable findings. |

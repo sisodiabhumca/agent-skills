@@ -2713,5 +2713,105 @@
     "slug": "pipeline-alert-auditor",
     "title": "Pipeline Alert Auditor",
     "description": "Vendor-neutral skill to pipeline alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "partner-alert-auditor",
+    "title": "Partner Alert Auditor",
+    "description": "Vendor-neutral skill to partner alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "mobile-alert-auditor",
+    "title": "Mobile Alert Auditor",
+    "description": "Vendor-neutral skill to mobile alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "cloud-alert-auditor",
+    "title": "Cloud Alert Auditor",
+    "description": "Vendor-neutral skill to cloud alert auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "api-cohort-auditor",
+    "title": "Api Cohort Auditor",
+    "description": "Vendor-neutral skill to api cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "billing-cohort-auditor",
+    "title": "Billing Cohort Auditor",
+    "description": "Vendor-neutral skill to billing cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "support-cohort-auditor",
+    "title": "Support Cohort Auditor",
+    "description": "Vendor-neutral skill to support cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "security-cohort-auditor",
+    "title": "Security Cohort Auditor",
+    "description": "Vendor-neutral skill to security cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "release-cohort-auditor",
+    "title": "Release Cohort Auditor",
+    "description": "Vendor-neutral skill to release cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "analytics-cohort-auditor",
+    "title": "Analytics Cohort Auditor",
+    "description": "Vendor-neutral skill to analytics cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "ops-cohort-auditor",
+    "title": "Ops Cohort Auditor",
+    "description": "Vendor-neutral skill to ops cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "growth-cohort-auditor",
+    "title": "Growth Cohort Auditor",
+    "description": "Vendor-neutral skill to growth cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "data-cohort-auditor",
+    "title": "Data Cohort Auditor",
+    "description": "Vendor-neutral skill to data cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "infra-cohort-auditor",
+    "title": "Infra Cohort Auditor",
+    "description": "Vendor-neutral skill to infra cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "product-cohort-auditor",
+    "title": "Product Cohort Auditor",
+    "description": "Vendor-neutral skill to product cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "sales-cohort-auditor",
+    "title": "Sales Cohort Auditor",
+    "description": "Vendor-neutral skill to sales cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "finance-cohort-auditor",
+    "title": "Finance Cohort Auditor",
+    "description": "Vendor-neutral skill to finance cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "privacy-cohort-auditor",
+    "title": "Privacy Cohort Auditor",
+    "description": "Vendor-neutral skill to privacy cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "identity-cohort-auditor",
+    "title": "Identity Cohort Auditor",
+    "description": "Vendor-neutral skill to identity cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "catalog-cohort-auditor",
+    "title": "Catalog Cohort Auditor",
+    "description": "Vendor-neutral skill to catalog cohort auditor and produce prioritized, actionable findings."
+  },
+  {
+    "slug": "pipeline-cohort-auditor",
+    "title": "Pipeline Cohort Auditor",
+    "description": "Vendor-neutral skill to pipeline cohort auditor and produce prioritized, actionable findings."
   }
 ]
